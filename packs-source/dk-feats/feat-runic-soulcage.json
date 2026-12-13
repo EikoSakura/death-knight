@@ -1,0 +1,43 @@
+{
+  "_id": "73HexU560Nbtw7F9",
+  "_key": "!items!73HexU560Nbtw7F9",
+  "name": "Runic Soulcage",
+  "type": "feat",
+  "img": "icons/magic/death/skull-energy-light-purple.webp",
+  "folder": "Cgom9BiutpKKd9Xa",
+  "sort": 5500000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You've successfully separated your soul from your body and safely stored it in a soul cage, transforming yourself into a lich. The nature and function of your soul cage is up to you, but you otherwise treat it like the soul cage of a lich.</p><p><strong>Special</strong> If you took a 1st-level death knight oath feat, you are no longer bound by the duties of your oath (typically listed in its second paragraph) but retain all of the benefits of the oath (typically listed in its first paragraph).</p>"
+    },
+    "level": {
+      "value": 20
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "rare",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "runic-soulcage"
+  }
+}

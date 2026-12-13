@@ -1,0 +1,56 @@
+{
+  "_id": "nQelkzWHFflO1hKN",
+  "_key": "!items!nQelkzWHFflO1hKN",
+  "name": "Oath of the Lich",
+  "type": "feat",
+  "img": "icons/magic/death/skull-humanoid-crown-white-blue.webp",
+  "folder": "KMYihuVwoyEAGQh8",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You pledged your soul to a powerful undead being, such as a lich or a necromancer, and in doing so, you gained great power. You are sanctified and gain the unholy trait. You gain resistance to spirit damage equal to half your level (rounded up).</p><p>As part of this oath, you are bound to obey your benefactor. This benefactor is controlled by the Game Master. Your benefactor can command you to complete tasks for them, have you give them items you obtained, or even force you to make certain decisions that may go against your will or that of your companions. When choosing this oath, ensure that you, the other players, and the Game Master are all in accord about the ramifications of this oath.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ActorTraits",
+        "add": [
+          "unholy"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "spirit",
+        "value": "ceil(@actor.level/2)"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "oath"
+      ]
+    },
+    "slug": "oath-of-the-lich"
+  }
+}

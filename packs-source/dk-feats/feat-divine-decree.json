@@ -1,0 +1,54 @@
+{
+  "_id": "yi4sSwoFuSNHw4ag",
+  "_key": "!items!yi4sSwoFuSNHw4ag",
+  "name": "Divine Decree",
+  "type": "feat",
+  "img": "icons/magic/unholy/hands-praying-fire-green.webp",
+  "folder": "sDbPP0AkWqAFgemx",
+  "sort": 3300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your deity has chosen to bestow more power upon you to accomplish your divine task. Increase the size of your focus pool by 1 (to the usual maximum of 3 Focus Points). When you @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Refocus}, you regain all spent Focus Points instead of just one.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Oath of the Bound"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.resources.focus.max",
+        "value": 1
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "divine-decree"
+  }
+}

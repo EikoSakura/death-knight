@@ -1,0 +1,48 @@
+{
+  "_id": "ap4Ma5AYAXmEXExV",
+  "_key": "!items!ap4Ma5AYAXmEXExV",
+  "name": "Obliterate",
+  "type": "feat",
+  "img": "icons/skills/melee/strike-axe-blood-red.webp",
+  "folder": "dJnUQNsDgUPuRmli",
+  "sort": 900000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Through practice, you've mastered the art of devastating blows. You gain the @UUID[Compendium.pf2e.feats-srd.Item.2xk4jdwcCfmasYfT]{Vicious Swing} feat as a bonus feat.</p><p><strong>Special</strong> You can use Runic Strike to empower Vicious Swing. When you do so, Vicious Swing gains the Runic 1 trait.</p>"
+    },
+    "level": {
+      "value": 2
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.feats-srd.Item.2xk4jdwcCfmasYfT"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "obliterate"
+  }
+}

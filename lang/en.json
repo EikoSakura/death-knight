@@ -1,0 +1,15 @@
+{
+  "DEATHKNIGHT": {
+    "Settings": {
+      "AutomateRunes": {
+        "Name": "Automate Runes",
+        "Hint": "Regain Runes at the start of a death knight's turn, spend them when Runic actions are used, grant and spend Runic Power, and remove Runic Strike once the empowered Strike is resolved. Disable to track Runes by hand."
+      }
+    },
+    "Notify": {
+      "RunicPowerGained": "{actor} gains Runic Power.",
+      "NoRunicPower": "{actor} doesn't have Runic Power to spend on {item}.",
+      "NotEnoughRunes": "{actor} doesn't have enough Runes for {item} (needs {cost}, has {value})."
+    }
+  }
+}

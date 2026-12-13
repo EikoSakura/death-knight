@@ -1,0 +1,111 @@
+{
+  "_id": "T03oVoDUiUmqCnDm",
+  "_key": "!items!T03oVoDUiUmqCnDm",
+  "name": "Weapon Specialization",
+  "type": "feat",
+  "img": "systems/pf2e/icons/features/classes/weapon-specialization.webp",
+  "folder": null,
+  "sort": 900000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>You've learned how to inflict greater injuries with the weapons you know best. You deal 2 additional damage with weapons and unarmed attacks in which you are an expert. This damage increases to 3 if you're a master, and to 4 if you're legendary.</p><p>The additional damage of your Runic Strike increases to 4 (or 8 cold damage if you are of the Frost Sect).</p>"
+    },
+    "level": {
+      "value": 7
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "unarmed-damage",
+          "weapon-damage"
+        ],
+        "slug": "weapon-specialization",
+        "label": "PF2E.WeaponSpecialization",
+        "hideIfDisabled": true,
+        "value": 2,
+        "predicate": [
+          {
+            "gte": [
+              "item:proficiency:rank",
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "key": "AdjustModifier",
+        "mode": "upgrade",
+        "priority": 0,
+        "selectors": [
+          "unarmed-damage",
+          "weapon-damage"
+        ],
+        "slug": "weapon-specialization",
+        "value": 3,
+        "predicate": [
+          "item:proficiency:rank:3"
+        ]
+      },
+      {
+        "key": "AdjustModifier",
+        "mode": "upgrade",
+        "priority": 0,
+        "selectors": [
+          "unarmed-damage",
+          "weapon-damage"
+        ],
+        "slug": "weapon-specialization",
+        "value": 4,
+        "predicate": [
+          "item:proficiency:rank:4"
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "flags.system.deathKnight.runicDamage",
+        "value": 4,
+        "predicate": [
+          {
+            "not": "feature:frost-sect"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "flags.system.deathKnight.runicDamage",
+        "value": 8,
+        "predicate": [
+          "feature:frost-sect"
+        ]
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "weapon-specialization-death-knight"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "Oa6xiqe1X2t27VcW",
+  "_key": "!items!Oa6xiqe1X2t27VcW",
+  "name": "Uncontested Might",
+  "type": "feat",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "IX2YmP6ZOFlSlwv8",
+  "sort": 1300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per turn</p><p><strong>Requirements</strong> You are wielding a two-handed weapon.</p><hr /><p>You channel your strength into your weapon, using it to defend yourself. You gain a +2 circumstance bonus to AC until the start of your next turn, but you can't use the weapon to attack until the start of your next turn. If you have @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Shield Block}, you can spend 1 Rune to use that reaction while your weapon is raised this way. The Hardness for this block is equal to twice your Runic Strike's additional damage. Your weapon doesn't take any damage as part of this reaction.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight",
+        "magical"
+      ]
+    },
+    "slug": "uncontested-might",
+    "frequency": {
+      "max": 1,
+      "per": "turn"
+    },
+    "selfEffect": {
+      "name": "Effect: Uncontested Might",
+      "uuid": "Compendium.death-knight.dk-effects.Item.16hsAL67rF8EbXoc"
+    }
+  }
+}

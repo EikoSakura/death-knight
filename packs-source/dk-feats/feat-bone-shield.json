@@ -1,0 +1,47 @@
+{
+  "_id": "DHUEK1YDsjDPhLEQ",
+  "_key": "!items!DHUEK1YDsjDPhLEQ",
+  "name": "Bone Shield",
+  "type": "feat",
+  "img": "icons/skills/wounds/anatomy-bone-joint.webp",
+  "folder": "dySc8DhrAL34BGrA",
+  "sort": 4100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>When you debilitate a creature, you become stronger, sapping its life force. When you successfully inflict the enfeebled condition via the Marrowrend action or the frightened condition via the Death Coil action, you gain a @UUID[Compendium.death-knight.dk-effects.Item.sXGsOyM0tGRDuC8B]{+2 status bonus to saving throws and a +1 status bonus to AC} for the same duration as the debilitation.</p>"
+    },
+    "level": {
+      "value": 14
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Death Coil or Marrowrend"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "bone-shield"
+  }
+}

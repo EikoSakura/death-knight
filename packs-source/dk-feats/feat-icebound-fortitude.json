@@ -1,0 +1,48 @@
+{
+  "_id": "owQu3B4IUBzxJa1o",
+  "_key": "!items!owQu3B4IUBzxJa1o",
+  "name": "Icebound Fortitude",
+  "type": "feat",
+  "img": "icons/magic/water/barrier-ice-shield.webp",
+  "folder": "FYCk9rKRE0enzFw3",
+  "sort": 2400000,
+  "effects": [],
+  "flags": {
+    "death-knight": {
+      "onRuneSpend": "Compendium.death-knight.dk-effects.Item.GCbLLqD1MGmLAG9b"
+    }
+  },
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your body is so cold and numb that you can more easily resist magical and mundane afflictions. When you spend at least 1 Rune, you gain a @UUID[Compendium.death-knight.dk-effects.Item.GCbLLqD1MGmLAG9b]{+2 status bonus} on saving throws against poisons, diseases, and curses until the end of your next turn.</p>"
+    },
+    "level": {
+      "value": 8
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cold",
+        "death-knight"
+      ]
+    },
+    "slug": "icebound-fortitude"
+  }
+}

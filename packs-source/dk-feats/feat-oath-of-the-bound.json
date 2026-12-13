@@ -1,0 +1,55 @@
+{
+  "_id": "ZDBcAD2lEHc1YNMf",
+  "_key": "!items!ZDBcAD2lEHc1YNMf",
+  "name": "Oath of the Bound",
+  "type": "feat",
+  "img": "icons/magic/unholy/hands-praying-fire-green.webp",
+  "folder": "KMYihuVwoyEAGQh8",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your power came to you in your dying breath, your deity having chosen to keep you alive to fulfill a divine duty. Choose a deity who doesn't find it anathema to raise undead. You gain the @UUID[Compendium.pf2e.feats-srd.Item.hT4INKGtly4QY8KN]{Domain Initiate} feat as a bonus feat, as well as a focus pool of 1 Focus Point. You can @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Refocus} as if you were a champion, and you treat your death knight class DC proficiency as your spellcasting proficiency. Your spellcasting attribute is Charisma.</p><p>When taking this oath, talk with your Game Master to determine what divine task your character must complete. Your character must make it a priority to finish this task. This doesn't mean they can't do anything else, such as adventuring with others, but they must still put active effort into their divine goal. As long as your divine oath isn't fulfilled, you can't truly die. Should you die, your deity will resurrect you three days later, either reanimating your corpse or creating a new body for you. Once you complete your divine task, you die instantly. You must also follow that deity's edicts and abide by their rules. If you fail to obey, and don't @UUID[Compendium.pf2e.spells-srd.Item.7Fd4lxozd11MQ55N]{Atone} within a reasonable timespan, your life is snuffed out and you die.</p><p><em>Add your deity to your character sheet before taking this feat so you can select one of its domains. Create a divine focus spellcasting entry keyed to Charisma for your domain spell.</em></p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.feats-srd.Item.hT4INKGtly4QY8KN"
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.proficiencies.spellcasting.rank",
+        "value": "ternary(gte(@actor.level,17),3,ternary(gte(@actor.level,9),2,1))"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "oath"
+      ]
+    },
+    "slug": "oath-of-the-bound"
+  }
+}

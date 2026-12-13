@@ -1,0 +1,51 @@
+{
+  "_id": "XfhVYaAGLlyCXa51",
+  "_key": "!items!XfhVYaAGLlyCXa51",
+  "name": "Runic Destruction",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-carved-stone-red.webp",
+  "folder": "Cgom9BiutpKKd9Xa",
+  "sort": 5400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your runic strikes are brimming with power. You deal 2 additional damage with all Runic Strikes.</p>"
+    },
+    "level": {
+      "value": 20
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "priority": 60,
+        "path": "flags.system.deathKnight.runicDamage",
+        "value": 2
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "runic-destruction"
+  }
+}

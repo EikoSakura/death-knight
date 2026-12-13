@@ -1,0 +1,50 @@
+{
+  "_id": "bggL1JFUjLr6uMFE",
+  "_key": "!items!bggL1JFUjLr6uMFE",
+  "name": "Runic Apotheosis",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-star-magenta.webp",
+  "folder": null,
+  "sort": 2100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Your capacity for generating runic power is beyond limits. At the start of each of your turns, you recover one additional spent Rune.</p>"
+    },
+    "level": {
+      "value": 19
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "flags.system.deathKnight.runeRegen",
+        "value": 1
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "runic-apotheosis"
+  }
+}

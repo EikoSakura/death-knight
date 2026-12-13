@@ -1,0 +1,46 @@
+{
+  "_id": "W6sOTOjC8SLJoSe0",
+  "_key": "!items!W6sOTOjC8SLJoSe0",
+  "name": "Defy Death",
+  "type": "feat",
+  "img": "icons/magic/death/hand-withered-gray.webp",
+  "folder": "XZI3tLJHKrNkNKC3",
+  "sort": 5100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "free"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You can choose to deny a body its natural death. You cast @UUID[Compendium.pf2e.spells-srd.Item.Hnc7eGi7vyZenAIm]{Breath of Life} as part of this action, in response to that spell's usual trigger. The creature recovers half of its maximum Hit Points, instead of the usual amount. As usual, you can't use breath of life if the triggering effect was <em>disintegrate</em> or a death effect, nor can you use Defy Death on yourself.</p>"
+    },
+    "level": {
+      "value": 18
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight",
+        "magical",
+        "runic-3"
+      ]
+    },
+    "slug": "defy-death"
+  }
+}

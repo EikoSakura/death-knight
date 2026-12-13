@@ -1,0 +1,72 @@
+{
+  "_id": "3qNfx0I9hWp5LR7x",
+  "_key": "!items!3qNfx0I9hWp5LR7x",
+  "name": "Runic Power",
+  "type": "feat",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "folder": "8HTL2TtOlpAEMB98",
+  "sort": 5900000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You gain your sect's Runic Power action: @UUID[Compendium.death-knight.dk-actions.Item.vjYTMR05Sh6eBEPG]{Heart Strike} (Blood), @UUID[Compendium.death-knight.dk-actions.Item.quHKknbC3ngQOsAQ]{Frost Strike} (Frost), or @UUID[Compendium.death-knight.dk-actions.Item.J2hMWA2cB09TzcpB]{Festering Strike} (Unholy).</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Death Knight Dedication"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.vjYTMR05Sh6eBEPG",
+        "allowDuplicate": false,
+        "predicate": [
+          "death-knight-sect:blood"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.quHKknbC3ngQOsAQ",
+        "allowDuplicate": false,
+        "predicate": [
+          "death-knight-sect:frost"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.J2hMWA2cB09TzcpB",
+        "allowDuplicate": false,
+        "predicate": [
+          "death-knight-sect:unholy"
+        ]
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "slug": "runic-power-archetype"
+  }
+}

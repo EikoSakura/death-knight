@@ -1,0 +1,47 @@
+{
+  "_id": "UoBg0GKcVy52WQAW",
+  "_key": "!items!UoBg0GKcVy52WQAW",
+  "name": "Frostwarden",
+  "type": "feat",
+  "img": "icons/magic/water/snowflake-ice-purple.webp",
+  "folder": "XkDhVzKDCuUnpKNh",
+  "sort": 1700000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your frigid runic magic is capable of ignoring the physical limitations of real frost. Cold damage you deal as part of an action with the Runic or Runic Power traits ignores resistance to cold damage, and treats immunity to cold damage as resistance equal to half the target's level (rounded up).</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Frost Sect"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "frostwarden"
+  }
+}

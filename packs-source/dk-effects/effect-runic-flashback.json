@@ -1,0 +1,45 @@
+{
+  "_id": "N1CYL55wDhO0BeOT",
+  "_key": "!items!N1CYL55wDhO0BeOT",
+  "name": "Effect: Runic Flashback",
+  "type": "effect",
+  "img": "icons/magic/symbols/runes-star-magenta.webp",
+  "folder": null,
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.TU3gsJtSmuXnQ9GR]{Runic Flashback}</p><p>You hold onto lingering energy around your runes: you don't lose runic power until the end of your next turn.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-end",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-runic-flashback"
+  }
+}

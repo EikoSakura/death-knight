@@ -1,0 +1,44 @@
+{
+  "_id": "JcYFCCbAI8QWaMRW",
+  "_key": "!items!JcYFCCbAI8QWaMRW",
+  "name": "Blood Tap",
+  "type": "feat",
+  "img": "icons/skills/wounds/blood-spurt-spray-red.webp",
+  "folder": "sDbPP0AkWqAFgemx",
+  "sort": 3200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "free"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Trigger</strong> Your turn begins.</p><hr /><p>You sacrifice blood for power. You take damage equal to your level (@Damage[@actor.level[untyped]]) and instantly regain up to 2 spent Runes. This damage can't be mitigated or reduced in any way.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight"
+      ]
+    },
+    "slug": "blood-tap"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "BCHslbIlAlZky7AG",
+  "_key": "!items!BCHslbIlAlZky7AG",
+  "name": "Fearsome Brute",
+  "type": "feat",
+  "img": "icons/skills/social/intimidation-impressing.webp",
+  "folder": "XgRoumc4CmetdoFA",
+  "sort": 3000000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Fear makes your foes weak and more vulnerable to your attacks. You gain a circumstance bonus to damage rolls for Strikes against frightened creatures. The bonus is equal to double the target's frightened value.</p><p>If you have master proficiency in Intimidation, increase the bonus to triple the target's frightened value.</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "strike-damage",
+        "slug": "fearsome-brute",
+        "type": "circumstance",
+        "value": "2 * @target.conditions.frightened.badge.value",
+        "predicate": [
+          "target:condition:frightened"
+        ]
+      },
+      {
+        "key": "AdjustModifier",
+        "mode": "multiply",
+        "selector": "strike-damage",
+        "slug": "fearsome-brute",
+        "value": 1.5,
+        "predicate": [
+          {
+            "gte": [
+              "skill:intimidation:rank",
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "fighter"
+      ]
+    },
+    "slug": "fearsome-brute-death-knight"
+  }
+}

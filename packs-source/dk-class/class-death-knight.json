@@ -1,0 +1,235 @@
+{
+  "_id": "TL5nUkWkFaqgYv9P",
+  "_key": "!items!TL5nUkWkFaqgYv9P",
+  "name": "Death Knight",
+  "type": "class",
+  "img": "icons/magic/death/undead-skeleton-lich-armor.webp",
+  "folder": null,
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p><em>Empowered by death. Touched by the Abyss. Death knights are walking examples of what happens when one plunges themselves into the darkness, only to be able to crawl back out stronger. A walking corpse, an undead warrior, living on only to further their goals, or the goals of their masters.</em></p><p><strong>During combat encounters…</strong> You channel the power of your runes to empower yourself and perform deadly magical effects, building up to powerful attacks through the invocation of runic power.</p><p><strong>During social encounters…</strong> You instill fear and respect into those who see you through your familiarity with death and decay.</p><p><strong>While exploring…</strong> You defend yourself and your allies through the use of special runic magic, as well as intimidate those too cowardly to fight you.</p><p><strong>In downtime…</strong> You meditate, train, and hone your power, often sacrificing what is left of your soul for greater power. No cost too great.</p><p><strong>You might…</strong></p><ul><li>See life as nothing but a currency, a currency you do not regret spending to obtain your power.</li><li>Be loyal to your cause, or the cause of your master.</li><li>Be willing to do anything for your goals.</li></ul><p><strong>Others probably…</strong></p><ul><li>See you as a monster for having defiled your soul.</li><li>Find you a necessary evil, someone only worth keeping around for your usefulness.</li><li>Believe you to be secretly working for a lich or other undead fiend.</li></ul><p>See @UUID[Compendium.death-knight.dk-class-features.Item.dbAG3KWnjyHde4eb]{Runic Magic} for the rules on Runes, Runic Power, and runic attacks.</p>"
+    },
+    "keyAbility": {
+      "value": [
+        "str",
+        "dex"
+      ]
+    },
+    "hp": 10,
+    "perception": 1,
+    "savingThrows": {
+      "fortitude": 2,
+      "reflex": 1,
+      "will": 2
+    },
+    "attacks": {
+      "simple": 1,
+      "martial": 1,
+      "advanced": 0,
+      "unarmed": 1,
+      "other": {
+        "name": "",
+        "rank": 0
+      }
+    },
+    "defenses": {
+      "unarmored": 1,
+      "light": 1,
+      "medium": 1,
+      "heavy": 1
+    },
+    "spellcasting": 0,
+    "trainedSkills": {
+      "value": [
+        "occultism",
+        "religion"
+      ],
+      "additional": 2
+    },
+    "classFeatLevels": {
+      "value": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+      ]
+    },
+    "ancestryFeatLevels": {
+      "value": [
+        1,
+        5,
+        9,
+        13,
+        17
+      ]
+    },
+    "generalFeatLevels": {
+      "value": [
+        3,
+        7,
+        11,
+        15,
+        19
+      ]
+    },
+    "skillFeatLevels": {
+      "value": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+      ]
+    },
+    "skillIncreaseLevels": {
+      "value": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19
+      ]
+    },
+    "items": {
+      "dk000": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.NScRFYhBY0H5tV9A",
+        "name": "Death's Call",
+        "level": 1,
+        "img": "icons/magic/death/skull-humanoid-white-blue.webp"
+      },
+      "dk001": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.dbAG3KWnjyHde4eb",
+        "name": "Runic Magic",
+        "level": 1,
+        "img": "icons/magic/symbols/runes-carved-stone-purple.webp"
+      },
+      "dk002": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.QzpwzvZYZOx5HNaD",
+        "name": "Sect",
+        "level": 1,
+        "img": "icons/magic/symbols/rune-sigil-black-pink.webp"
+      },
+      "dk003": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.y1KSYgW38368GHan",
+        "name": "Weapon Expertise",
+        "level": 5,
+        "img": "systems/pf2e/icons/features/classes/weapon-expertise.webp"
+      },
+      "dk004": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.3RbRcP6oAGniryB0",
+        "name": "Juggernaut",
+        "level": 7,
+        "img": "icons/creatures/mammals/bull-horned-blue.webp"
+      },
+      "dk005": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.T03oVoDUiUmqCnDm",
+        "name": "Weapon Specialization",
+        "level": 7,
+        "img": "systems/pf2e/icons/features/classes/weapon-specialization.webp"
+      },
+      "dk006": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.BSvrGTlHJN911RYm",
+        "name": "Death Knight Expertise",
+        "level": 9,
+        "img": "icons/magic/symbols/runes-carved-stone-red.webp"
+      },
+      "dk007": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.qfn3PdUWkTzKPh27",
+        "name": "Reflex Expertise",
+        "level": 9,
+        "img": "icons/magic/symbols/symbol-lightning-bolt.webp"
+      },
+      "dk008": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.DE8B44NGKdk77qDV",
+        "name": "Sect Mastery",
+        "level": 9,
+        "img": "icons/magic/symbols/rune-sigil-horned-white-purple.webp"
+      },
+      "dk009": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.DQKcwkEXuRa8tLS5",
+        "name": "Perception Expertise",
+        "level": 11,
+        "img": "icons/creatures/eyes/human-single-blue.webp"
+      },
+      "dk010": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.IdUmAP0AwR0nKfHU",
+        "name": "Armor Expertise",
+        "level": 11,
+        "img": "icons/equipment/chest/breastplate-banded-steel-gold.webp"
+      },
+      "dk011": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.FoCGFXlVezCdKfHt",
+        "name": "Greater Juggernaut",
+        "level": 13,
+        "img": "systems/pf2e/icons/features/classes/greater-juggernaut.webp"
+      },
+      "dk012": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.JPSS9FAmlYoUvhSN",
+        "name": "Weapon Mastery",
+        "level": 13,
+        "img": "systems/pf2e/icons/features/classes/weapon-mastery.webp"
+      },
+      "dk013": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.7K1qzdW1nV8bsLTG",
+        "name": "Greater Weapon Specialization",
+        "level": 15,
+        "img": "icons/skills/melee/hand-grip-sword-orange.webp"
+      },
+      "dk014": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.Extj0hdfbLkwNqMH",
+        "name": "Indomitable Will",
+        "level": 15,
+        "img": "systems/pf2e/icons/features/classes/indomitable-will.webp"
+      },
+      "dk015": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.7a2JjucN4SVKr56h",
+        "name": "Armor Mastery",
+        "level": 17,
+        "img": "icons/equipment/chest/breastplate-sculpted-grey.webp"
+      },
+      "dk016": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.03yUhwRjl11VvrE3",
+        "name": "Death Knight Mastery",
+        "level": 17,
+        "img": "icons/magic/symbols/runes-star-pentagon-magenta.webp"
+      },
+      "dk017": {
+        "uuid": "Compendium.death-knight.dk-class-features.Item.bggL1JFUjLr6uMFE",
+        "name": "Runic Apotheosis",
+        "level": 19,
+        "img": "icons/magic/symbols/runes-star-magenta.webp"
+      }
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "uncommon",
+      "value": []
+    },
+    "slug": "death-knight"
+  }
+}

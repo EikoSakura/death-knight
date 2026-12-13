@@ -1,0 +1,57 @@
+{
+  "_id": "XML81ZkPiCUGkate",
+  "_key": "!items!XML81ZkPiCUGkate",
+  "name": "Juggernaut's Fortitude",
+  "type": "feat",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "folder": "8HTL2TtOlpAEMB98",
+  "sort": 6000000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your proficiency rank in Fortitude saves increases to master.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Death Knight Dedication"
+        },
+        {
+          "value": "expert in Fortitude saves"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "slug": "juggernauts-fortitude-death-knight",
+    "subfeatures": {
+      "proficiencies": {
+        "fortitude": {
+          "rank": 3
+        }
+      }
+    }
+  }
+}

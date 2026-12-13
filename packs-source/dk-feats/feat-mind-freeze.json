@@ -1,0 +1,47 @@
+{
+  "_id": "5gFEVq53zgXAA2Av",
+  "_key": "!items!5gFEVq53zgXAA2Av",
+  "name": "Mind Freeze",
+  "type": "feat",
+  "img": "icons/magic/water/orb-ice-web.webp",
+  "folder": "sDbPP0AkWqAFgemx",
+  "sort": 3800000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "reaction"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Trigger</strong> A creature within 30 feet that you're aware of uses an action with the concentrate trait.</p><hr /><p>You swiftly attempt to freeze your foe's mental processes. Attempt to counteract the triggering action, using a @Check[death-knight]{Runic Attack} roll as your counteract check. If counteracting a spell, treat your counteract rank as 2 + half your level (rounded up). Regardless of the outcome, the target becomes immune to Mind Freeze for 1 hour.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cold",
+        "concentrate",
+        "death-knight",
+        "magical",
+        "runic-2"
+      ]
+    },
+    "slug": "mind-freeze"
+  }
+}

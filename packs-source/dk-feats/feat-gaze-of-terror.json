@@ -1,0 +1,52 @@
+{
+  "_id": "ehD4Y3HGSYt3nIKW",
+  "_key": "!items!ehD4Y3HGSYt3nIKW",
+  "name": "Gaze of Terror",
+  "type": "feat",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "FYCk9rKRE0enzFw3",
+  "sort": 2300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You use the power of your runes to flash a glyph which instills fear directly into a being's soul. Attempt to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} a foe within range, even if the target is temporarily immune to further Demoralize attempts from you. You can use a @Check[death-knight|defense:will]{Runic Attack} roll instead of an Intimidation check for this attempt.</p>"
+    },
+    "level": {
+      "value": 8
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "trained in Intimidation"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight",
+        "fear",
+        "mental",
+        "runic-1",
+        "visual"
+      ]
+    },
+    "slug": "gaze-of-terror"
+  }
+}

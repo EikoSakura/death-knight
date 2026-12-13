@@ -1,0 +1,71 @@
+{
+  "_id": "agh6PkDaZudVEETo",
+  "_key": "!items!agh6PkDaZudVEETo",
+  "name": "Basic Runemancy",
+  "type": "feat",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "folder": "8HTL2TtOlpAEMB98",
+  "sort": 5700000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You gain a 1st- or 2nd-level death knight feat.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Death Knight Dedication"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "basicRunemancy",
+        "adjustName": false,
+        "prompt": "PF2E.SpecificRule.Prompt.LevelOneOrTwoClassFeat",
+        "choices": {
+          "itemType": "feat",
+          "filter": [
+            "item:category:class",
+            "item:trait:death-knight",
+            {
+              "lte": [
+                "item:level",
+                2
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.system.rulesSelections.basicRunemancy}"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "slug": "basic-runemancy"
+  }
+}

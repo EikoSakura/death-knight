@@ -1,0 +1,48 @@
+{
+  "_id": "mFZ8Rd4DqRg708ef",
+  "_key": "!items!mFZ8Rd4DqRg708ef",
+  "name": "Howling Blast",
+  "type": "feat",
+  "img": "icons/magic/air/wind-tornado-wall-blue.webp",
+  "folder": "IX2YmP6ZOFlSlwv8",
+  "sort": 1100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 2
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Range</strong> 30 feet; <strong>Area</strong> @Template[type:burst|distance:10]{10-foot burst}</p><p><strong>Defense</strong> Fortitude</p><hr /><p>You unleash a swift blast of frigid winds which chill enemies to the bone. All creatures in the area other than yourself take @Damage[2d6[persistent,cold]] damage with a @Check[fortitude|against:death-knight] save against your class DC. Any enemy taking persistent cold damage from Howling Blast takes a @UUID[Compendium.death-knight.dk-effects.Item.5GxcepVpu8qF2CLA]{–10-foot status penalty to all Speeds} for the duration of the persistent damage.</p><hr /><p><strong>Critical Success</strong> The target takes no damage.</p><p><strong>Success</strong> The target takes full damage, but automatically succeeds on its first recovery check.</p><p><strong>Failure</strong> The target takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1}.</p><p><strong>Critical Failure</strong> The target takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cold",
+        "concentrate",
+        "death-knight",
+        "magical",
+        "manipulate",
+        "runic-power"
+      ]
+    },
+    "slug": "howling-blast"
+  }
+}

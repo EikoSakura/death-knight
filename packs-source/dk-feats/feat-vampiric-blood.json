@@ -1,0 +1,50 @@
+{
+  "_id": "B2D1P80sY97lgZTk",
+  "_key": "!items!B2D1P80sY97lgZTk",
+  "name": "Vampiric Blood",
+  "type": "feat",
+  "img": "icons/magic/death/mouth-bite-fangs-vampire.webp",
+  "folder": "dySc8DhrAL34BGrA",
+  "sort": 4300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You surge with the power of unholy blood. You gain fast healing 4 for 1 minute. You can benefit from this healing effect despite being undead. At 18th level, the fast healing increases to 6.</p>"
+    },
+    "level": {
+      "value": 14
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "healing",
+        "magical",
+        "runic-power"
+      ]
+    },
+    "slug": "vampiric-blood",
+    "selfEffect": {
+      "name": "Effect: Vampiric Blood",
+      "uuid": "Compendium.death-knight.dk-effects.Item.iwuXLV942e1PoXgz"
+    }
+  }
+}

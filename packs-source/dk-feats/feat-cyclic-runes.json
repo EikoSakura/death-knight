@@ -1,0 +1,50 @@
+{
+  "_id": "8RAOtSSBZBUeOcGA",
+  "_key": "!items!8RAOtSSBZBUeOcGA",
+  "name": "Cyclic Runes",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
+  "folder": "Cgom9BiutpKKd9Xa",
+  "sort": 5200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You've managed to etch additional runes into your body without causing lasting harm to you. Increase your maximum number of Runes by 1.</p>"
+    },
+    "level": {
+      "value": 20
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "SpecialResource",
+        "slug": "runes",
+        "label": "Runes",
+        "max": 7
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "cyclic-runes"
+  }
+}

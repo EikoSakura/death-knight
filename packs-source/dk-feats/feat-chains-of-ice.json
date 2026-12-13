@@ -1,0 +1,47 @@
+{
+  "_id": "pxAEO3Y09xAA5qtJ",
+  "_key": "!items!pxAEO3Y09xAA5qtJ",
+  "name": "Chains of Ice",
+  "type": "feat",
+  "img": "icons/magic/control/debuff-chains-blue.webp",
+  "folder": "dJnUQNsDgUPuRmli",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 creature</p><p><strong>Defense</strong> Fortitude</p><hr /><p>You use the powers of runes to conjure chains of ice that bind your target. The target must attempt a @Check[fortitude|against:death-knight] save against your class DC.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p><p><strong>Success</strong> The target takes a @UUID[Compendium.death-knight.dk-effects.Item.VRkuGESPEb1yChp1]{–10-foot status penalty to its Speeds} until the end of its next turn.</p><p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilized}. Attempts to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escape} are made against your class DC.</p><p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} for 1 round, then immobilized thereafter.</p>"
+    },
+    "level": {
+      "value": 2
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cold",
+        "concentrate",
+        "death-knight",
+        "magical",
+        "runic-1"
+      ]
+    },
+    "slug": "chains-of-ice"
+  }
+}

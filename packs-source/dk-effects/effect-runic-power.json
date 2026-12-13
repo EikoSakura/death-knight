@@ -1,0 +1,45 @@
+{
+  "_id": "1tBtWlkRhE8Yh3Kv",
+  "_key": "!items!1tBtWlkRhE8Yh3Kv",
+  "name": "Effect: Runic Power",
+  "type": "effect",
+  "img": "icons/magic/symbols/runes-star-pentagon-magenta.webp",
+  "folder": null,
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>You have runic power, gained by spending 3 or more Runes within 1 minute. You can use actions with the Runic Power trait. Runic power is lost when you spend it or if it isn't spent within 1 minute.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "minutes",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-runic-power"
+  }
+}

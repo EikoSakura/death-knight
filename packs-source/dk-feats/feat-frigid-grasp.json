@@ -1,0 +1,47 @@
+{
+  "_id": "6Uj7qOEh9jR1yPY6",
+  "_key": "!items!6Uj7qOEh9jR1yPY6",
+  "name": "Frigid Grasp",
+  "type": "feat",
+  "img": "icons/magic/control/debuff-chains-shackles-movement-blue.webp",
+  "folder": "sDbPP0AkWqAFgemx",
+  "sort": 3500000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>When you use @UUID[Compendium.death-knight.dk-feats.Item.pxAEO3Y09xAA5qtJ]{Chains of Ice}, you can target up to 4 creatures within range, rather than just one.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Chains of Ice"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "frigid-grasp"
+  }
+}

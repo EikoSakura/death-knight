@@ -1,0 +1,45 @@
+{
+  "_id": "pYa3RQDcJSGSbQvy",
+  "_key": "!items!pYa3RQDcJSGSbQvy",
+  "name": "Path of Frost",
+  "type": "feat",
+  "img": "icons/magic/water/tendrils-ice-growth.webp",
+  "folder": "XgRoumc4CmetdoFA",
+  "sort": 3100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You use the powers of the dead to carve a path of frigid air for you and your allies. While moving at half your Speed, you and all allies ignore difficult terrain and can walk over liquid surfaces as they freeze beneath your feet.</p><p><strong>Special</strong> If you are of the Frost Sect, you move at your full Speed instead of half.</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cold",
+        "death-knight",
+        "exploration"
+      ]
+    },
+    "slug": "path-of-frost"
+  }
+}

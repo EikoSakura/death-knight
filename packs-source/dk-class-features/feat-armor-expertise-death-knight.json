@@ -1,0 +1,150 @@
+{
+  "_id": "IdUmAP0AwR0nKfHU",
+  "_key": "!items!IdUmAP0AwR0nKfHU",
+  "name": "Armor Expertise",
+  "type": "feat",
+  "img": "icons/equipment/chest/breastplate-banded-steel-gold.webp",
+  "folder": null,
+  "sort": 1400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>You have spent so much time wearing armor that you know how to make the most of its protection. Your proficiency ranks for light, medium, and heavy armor, as well as for unarmored defense, increase to expert. You gain the armor specialization effects of medium and heavy armor.</p>"
+    },
+    "level": {
+      "value": 11
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "Resistance",
+        "type": "piercing",
+        "value": "1 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:medium",
+          "armor:group:composite"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "bludgeoning",
+        "value": "1 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:medium",
+          "armor:group:leather"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "slashing",
+        "value": "1 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:medium",
+          "armor:group:plate"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "piercing",
+        "value": "2 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:heavy",
+          "armor:group:composite"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "bludgeoning",
+        "value": "2 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:heavy",
+          "armor:group:leather"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "slashing",
+        "value": "2 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:heavy",
+          "armor:group:plate"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "precision",
+        "value": "3 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:medium",
+          "armor:group:skeletal"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "precision",
+        "value": "5 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:heavy",
+          "armor:group:skeletal"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "critical-hits",
+        "value": "4 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:medium",
+          "armor:group:chain"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "critical-hits",
+        "value": "6 + @armor.system.runes.potency",
+        "predicate": [
+          "armor:category:heavy",
+          "armor:group:chain"
+        ]
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "armor-expertise-death-knight",
+    "subfeatures": {
+      "proficiencies": {
+        "light": {
+          "rank": 2
+        },
+        "medium": {
+          "rank": 2
+        },
+        "heavy": {
+          "rank": 2
+        },
+        "unarmored": {
+          "rank": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "iwuXLV942e1PoXgz",
+  "_key": "!items!iwuXLV942e1PoXgz",
+  "name": "Effect: Vampiric Blood",
+  "type": "effect",
+  "img": "icons/magic/death/mouth-bite-fangs-vampire.webp",
+  "folder": null,
+  "sort": 1300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.B2D1P80sY97lgZTk]{Vampiric Blood}</p><p>You gain fast healing 4 for 1 minute (fast healing 6 at 18th level). You benefit from this healing despite being undead.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "minutes",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FastHealing",
+        "value": "ternary(gte(@actor.level,18),6,4)"
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-vampiric-blood"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "GCbLLqD1MGmLAG9b",
+  "_key": "!items!GCbLLqD1MGmLAG9b",
+  "name": "Effect: Icebound Fortitude",
+  "type": "effect",
+  "img": "icons/magic/water/barrier-ice-shield.webp",
+  "folder": null,
+  "sort": 1000000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.owQu3B4IUBzxJa1o]{Icebound Fortitude}</p><p>You gain a +2 status bonus to saving throws against poisons, diseases, and curses until the end of your next turn.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-end",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "status",
+        "value": 2,
+        "predicate": [
+          {
+            "or": [
+              "poison",
+              "disease",
+              "curse"
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-icebound-fortitude"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "Extj0hdfbLkwNqMH",
+  "_key": "!items!Extj0hdfbLkwNqMH",
+  "name": "Indomitable Will",
+  "type": "feat",
+  "img": "systems/pf2e/icons/features/classes/indomitable-will.webp",
+  "folder": null,
+  "sort": 1800000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Your runes make it difficult to control you. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p>"
+    },
+    "level": {
+      "value": 15
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "AdjustDegreeOfSuccess",
+        "selector": "will",
+        "adjustment": {
+          "success": "one-degree-better"
+        }
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "indomitable-will-death-knight",
+    "subfeatures": {
+      "proficiencies": {
+        "will": {
+          "rank": 3
+        }
+      }
+    }
+  }
+}

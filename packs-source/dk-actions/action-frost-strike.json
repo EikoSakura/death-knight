@@ -1,0 +1,63 @@
+{
+  "_id": "quHKknbC3ngQOsAQ",
+  "_key": "!items!quHKknbC3ngQOsAQ",
+  "name": "Frost Strike",
+  "type": "action",
+  "img": "icons/magic/water/strike-weapon-blade-ice-blue.webp",
+  "folder": null,
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "offensive",
+    "description": {
+      "value": "<p><strong>Requirements</strong> Your last action was a melee Strike.</p><hr /><p>You deliver a follow-up Strike that chills the soul. Make a melee Strike using the same multiple attack penalty as your previous Strike. This Strike must be made against the same target as the previous Strike, but it can be made using a different weapon. All damage dealt using Frost Strike changes to cold damage.</p><p>Enable the Frost Strike toggle on your sheet before rolling damage to convert the Strike's damage to cold.</p>"
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "frost-strike",
+        "label": "Frost Strike",
+        "toggleable": true
+      },
+      {
+        "key": "DamageAlteration",
+        "mode": "override",
+        "property": "damage-type",
+        "selectors": [
+          "strike-damage"
+        ],
+        "value": "cold",
+        "predicate": [
+          "frost-strike",
+          "item:melee"
+        ]
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cold",
+        "death-knight",
+        "flourish",
+        "magical",
+        "press",
+        "runic-power"
+      ]
+    },
+    "slug": "frost-strike"
+  }
+}

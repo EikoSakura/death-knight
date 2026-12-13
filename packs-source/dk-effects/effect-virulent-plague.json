@@ -1,0 +1,199 @@
+{
+  "_id": "6T2FZh4Ad7kSemBm",
+  "_key": "!items!6T2FZh4Ad7kSemBm",
+  "name": "Virulent Plague",
+  "type": "effect",
+  "img": "icons/skills/wounds/illness-disease-glowing-green.webp",
+  "folder": null,
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p><strong>Traits</strong> rare, disease, injury, magical</p><p>A strange, magical disease which manifests itself as putrid runes carving themselves on the flesh of those afflicted by it. A death knight's Virulent Plague uses their class DC as its saving throw DC and their level as its level.</p><p><strong>Saving Throw</strong> Fortitude against the death knight's class DC; <strong>Maximum Duration</strong> 6 rounds</p><p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} (1 round)</p><p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} (1 round)</p><p><strong>Stage 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} (1 round)</p><p><strong>Stage 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} (1 round)</p><hr /><p>Drag this effect onto an afflicted creature and set its counter to the current stage; the matching conditions are applied automatically.</p>"
+    },
+    "duration": {
+      "value": 6,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7",
+        "inMemoryOnly": true,
+        "allowDuplicate": false,
+        "reevaluateOnUpdate": true,
+        "onDeleteActions": {
+          "grantee": "restrict"
+        },
+        "alterations": [
+          {
+            "mode": "override",
+            "property": "badge-value",
+            "value": 1
+          }
+        ],
+        "predicate": [
+          "parent:badge:value:1"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm",
+        "inMemoryOnly": true,
+        "allowDuplicate": false,
+        "reevaluateOnUpdate": true,
+        "onDeleteActions": {
+          "grantee": "restrict"
+        },
+        "alterations": [
+          {
+            "mode": "override",
+            "property": "badge-value",
+            "value": 1
+          }
+        ],
+        "predicate": [
+          "parent:badge:value:1"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7",
+        "inMemoryOnly": true,
+        "allowDuplicate": false,
+        "reevaluateOnUpdate": true,
+        "onDeleteActions": {
+          "grantee": "restrict"
+        },
+        "alterations": [
+          {
+            "mode": "override",
+            "property": "badge-value",
+            "value": 2
+          }
+        ],
+        "predicate": [
+          "parent:badge:value:2"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm",
+        "inMemoryOnly": true,
+        "allowDuplicate": false,
+        "reevaluateOnUpdate": true,
+        "onDeleteActions": {
+          "grantee": "restrict"
+        },
+        "alterations": [
+          {
+            "mode": "override",
+            "property": "badge-value",
+            "value": 2
+          }
+        ],
+        "predicate": [
+          "parent:badge:value:2"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18",
+        "inMemoryOnly": true,
+        "allowDuplicate": false,
+        "reevaluateOnUpdate": true,
+        "onDeleteActions": {
+          "grantee": "restrict"
+        },
+        "alterations": [
+          {
+            "mode": "override",
+            "property": "badge-value",
+            "value": 2
+          }
+        ],
+        "predicate": [
+          "parent:badge:value:3"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18",
+        "inMemoryOnly": true,
+        "allowDuplicate": false,
+        "reevaluateOnUpdate": true,
+        "onDeleteActions": {
+          "grantee": "restrict"
+        },
+        "alterations": [
+          {
+            "mode": "override",
+            "property": "badge-value",
+            "value": 2
+          }
+        ],
+        "predicate": [
+          "parent:badge:value:4"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3",
+        "inMemoryOnly": true,
+        "allowDuplicate": false,
+        "reevaluateOnUpdate": true,
+        "onDeleteActions": {
+          "grantee": "restrict"
+        },
+        "alterations": [
+          {
+            "mode": "override",
+            "property": "badge-value",
+            "value": 1
+          }
+        ],
+        "predicate": [
+          "parent:badge:value:4"
+        ]
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "virulent-plague",
+    "badge": {
+      "type": "counter",
+      "value": 1,
+      "min": 1,
+      "max": 4,
+      "loop": false,
+      "labels": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3",
+        "Stage 4"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "myNFc8OYRBzH8WRW",
+  "_key": "!items!myNFc8OYRBzH8WRW",
+  "name": "Effect: Annihilate",
+  "type": "effect",
+  "img": "icons/skills/melee/strike-blade-blood-red.webp",
+  "folder": null,
+  "sort": 1700000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.QwTOSpkYJxZQf6YD]{Annihilate}</p><p>Your next Heart Strike, Frost Strike, or Festering Strike this turn is rolled twice, taking the higher result. This is a fortune effect.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-end",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "RollTwice",
+        "selector": [
+          "strike-attack-roll"
+        ],
+        "keep": "higher",
+        "removeAfterRoll": true
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-annihilate"
+  }
+}

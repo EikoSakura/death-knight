@@ -1,0 +1,50 @@
+{
+  "_id": "RsekA7pPYvCNNIBQ",
+  "_key": "!items!RsekA7pPYvCNNIBQ",
+  "name": "Effect: Blood Rune Vigor",
+  "type": "effect",
+  "img": "icons/skills/wounds/blood-cells-vessel-red.webp",
+  "folder": null,
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-class-features.Item.hbZqBGVIJX7mSQH8]{Blood Sect}</p><p>You gain temporary Hit Points equal to half your level (rounded up) for 2 rounds.</p>"
+    },
+    "duration": {
+      "value": 2,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "TempHP",
+        "value": "ceil(@actor.level/2)"
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-blood-rune-vigor"
+  }
+}

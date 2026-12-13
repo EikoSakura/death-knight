@@ -1,0 +1,47 @@
+{
+  "_id": "AUCNJhj17X1xQW9s",
+  "_key": "!items!AUCNJhj17X1xQW9s",
+  "name": "Runeforge",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-carved-stone-green.webp",
+  "folder": "FYCk9rKRE0enzFw3",
+  "sort": 2600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You can engrave weapons with more permanent magical runes. This is a process that takes 1 day of work. Once completed, choose up to two weapons. Each of these weapons gains one weapon property rune whose item level must be equal to or lower than your level. This rune doesn't count toward the weapon's normal property rune limit. Any runes engraved this way function only in your hands; if anyone other than you wields the weapon, the additional engraved runes cease to function. Additionally, as long as the weapon is on the same plane as you, you can pinpoint how far away you are from the engraved weapon.</p><p>You can have only up to two weapons engraved this way, and each weapon can have only one engraved rune at a time. Attempting to engrave a third weapon with this activity causes one of the previous two weapons to lose the rune engraved onto it.</p>"
+    },
+    "level": {
+      "value": 8
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight",
+        "downtime",
+        "exploration",
+        "manipulate"
+      ]
+    },
+    "slug": "runeforge"
+  }
+}

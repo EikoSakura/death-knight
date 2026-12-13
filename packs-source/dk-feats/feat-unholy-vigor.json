@@ -1,0 +1,47 @@
+{
+  "_id": "XWJTjxL1lfsiLPrt",
+  "_key": "!items!XWJTjxL1lfsiLPrt",
+  "name": "Unholy Vigor",
+  "type": "feat",
+  "img": "icons/magic/control/buff-strength-muscle-damage-red.webp",
+  "folder": "YdnheSU2tslhLE0y",
+  "sort": 4900000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You've managed to augment not just your bones but your very flesh as well. When benefiting from @UUID[Compendium.death-knight.dk-feats.Item.6DyCEW0hpOBMIvTs]{Boneward}, you also gain an equal amount of resistance to slashing damage for the same duration.</p>"
+    },
+    "level": {
+      "value": 16
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Boneward"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "unholy-vigor"
+  }
+}

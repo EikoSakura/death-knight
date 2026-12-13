@@ -1,0 +1,58 @@
+{
+  "_id": "3RbRcP6oAGniryB0",
+  "_key": "!items!3RbRcP6oAGniryB0",
+  "name": "Juggernaut",
+  "type": "feat",
+  "img": "icons/creatures/mammals/bull-horned-blue.webp",
+  "folder": null,
+  "sort": 800000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Your body is accustomed to physical hardship and resistant to ailments. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p>"
+    },
+    "level": {
+      "value": 7
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "AdjustDegreeOfSuccess",
+        "selector": "fortitude",
+        "adjustment": {
+          "success": "one-degree-better"
+        }
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "juggernaut-death-knight",
+    "subfeatures": {
+      "proficiencies": {
+        "fortitude": {
+          "rank": 3
+        }
+      }
+    }
+  }
+}

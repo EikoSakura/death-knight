@@ -1,0 +1,43 @@
+{
+  "_id": "TkMBkF7JGLCIjnwH",
+  "_key": "!items!TkMBkF7JGLCIjnwH",
+  "name": "Whispers of the Dead",
+  "type": "feat",
+  "img": "icons/magic/death/undead-ghost-scream-teal.webp",
+  "folder": "IX2YmP6ZOFlSlwv8",
+  "sort": 1400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You become able to commune with corpses through ancient rites and runic rituals. You can cast the @UUID[Compendium.pf2e.spells-srd.Item.WRmh1aKEo0dI0NJs]{Corpse Communion} ritual. You gain a +2 circumstance bonus to all skill checks made to cast this ritual and don't suffer any ill effects from consuming the dead corpse.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "uncommon",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "whispers-of-the-dead"
+  }
+}

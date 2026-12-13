@@ -1,0 +1,52 @@
+{
+  "_id": "16hsAL67rF8EbXoc",
+  "_key": "!items!16hsAL67rF8EbXoc",
+  "name": "Effect: Uncontested Might",
+  "type": "effect",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": null,
+  "sort": 800000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.Oa6xiqe1X2t27VcW]{Uncontested Might}</p><p>You gain a +2 circumstance bonus to AC until the start of your next turn, but you can't use the raised weapon to attack.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "ac",
+        "type": "circumstance",
+        "value": 2
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-uncontested-might"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "_id": "QzpwzvZYZOx5HNaD",
+  "_key": "!items!QzpwzvZYZOx5HNaD",
+  "name": "Sect",
+  "type": "feat",
+  "img": "icons/magic/symbols/rune-sigil-black-pink.webp",
+  "folder": null,
+  "sort": 600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>You choose a sect, which dictates your particular affinity for the various types of death runes you etch and utilize. At 1st level, your sect grants you various class features and actions, as well as more features as you gain levels.</p><p><strong>Specialization</strong> Your sect's specialization usually alters your Runic Strike action, as well as imparting various powers to you.</p><p><strong>Runic Power</strong> Your sect's Runic Power is a special ability which utilizes the runic power you obtain by spending Runes.</p><p><strong>Mastery</strong> At 9th level, you gain mastery over your sect, granting you a special feature unique to your sect.</p><ul><li>@UUID[Compendium.death-knight.dk-class-features.Item.hbZqBGVIJX7mSQH8]{Blood Sect}</li><li>@UUID[Compendium.death-knight.dk-class-features.Item.1tA2JNaAIeZ51eZh]{Frost Sect}</li><li>@UUID[Compendium.death-knight.dk-class-features.Item.Bn3yvxsjwkhPgeHf]{Unholy Sect}</li></ul>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "sect",
+        "adjustName": false,
+        "prompt": "Select a sect.",
+        "choices": [
+          {
+            "label": "Blood Sect",
+            "value": "Compendium.death-knight.dk-class-features.Item.hbZqBGVIJX7mSQH8"
+          },
+          {
+            "label": "Frost Sect",
+            "value": "Compendium.death-knight.dk-class-features.Item.1tA2JNaAIeZ51eZh"
+          },
+          {
+            "label": "Unholy Sect",
+            "value": "Compendium.death-knight.dk-class-features.Item.Bn3yvxsjwkhPgeHf"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.system.rulesSelections.sect}",
+        "allowDuplicate": false
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "sect"
+  }
+}

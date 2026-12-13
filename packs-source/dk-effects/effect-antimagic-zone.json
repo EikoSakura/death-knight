@@ -1,0 +1,55 @@
+{
+  "_id": "aWPxoVeGrG0hreC8",
+  "_key": "!items!aWPxoVeGrG0hreC8",
+  "name": "Effect: Antimagic Zone",
+  "type": "effect",
+  "img": "icons/magic/defensive/shield-barrier-glowing-triangle-magenta.webp",
+  "folder": null,
+  "sort": 1600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.e9MstHrDrc7gCnOk]{Antimagic Zone}</p><p>You take a –2 status penalty to spell attack rolls and spell DCs until the start of your next turn.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "spell-attack",
+          "spell-dc"
+        ],
+        "type": "status",
+        "value": -2
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-antimagic-zone"
+  }
+}

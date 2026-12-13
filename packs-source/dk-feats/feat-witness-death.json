@@ -1,0 +1,47 @@
+{
+  "_id": "5sBaHRS0Q2VgJuIu",
+  "_key": "!items!5sBaHRS0Q2VgJuIu",
+  "name": "Witness Death",
+  "type": "feat",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-teal.webp",
+  "folder": "dySc8DhrAL34BGrA",
+  "sort": 4400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>When you use @UUID[Compendium.death-knight.dk-feats.Item.ehD4Y3HGSYt3nIKW]{Gaze of Terror}, you can spend one additional Rune to target any number of creatures within 30 feet, rather than just one creature.</p>"
+    },
+    "level": {
+      "value": 14
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Gaze of Terror"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "witness-death"
+  }
+}

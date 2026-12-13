@@ -1,0 +1,47 @@
+{
+  "_id": "wOvUCBGDzECIWtXE",
+  "_key": "!items!wOvUCBGDzECIWtXE",
+  "name": "Improved Perpetual Power",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-triangle-magenta.webp",
+  "folder": "sDbPP0AkWqAFgemx",
+  "sort": 3600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your runes are more sensitive and can recharge with ease. When you fail (but don't critically fail) the flat check for @UUID[Compendium.death-knight.dk-feats.Item.XGPiJvEYJSuFwx2D]{Perpetual Power}, you still recover 1 spent Rune.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Perpetual Power"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "improved-perpetual-power"
+  }
+}

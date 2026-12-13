@@ -1,0 +1,132 @@
+{
+  "_id": "iLwGczJFeZT3230B",
+  "_key": "!items!iLwGczJFeZT3230B",
+  "name": "Death Knight Dedication",
+  "type": "feat",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "folder": "8HTL2TtOlpAEMB98",
+  "sort": 5600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Access</strong> You take a death knight's oath.</p><hr /><p>You take a plunge into the darkness, and come out stronger. You become trained in Religion or Occultism; if you were already trained in both Religion and Occultism, you instead become trained in a skill of your choice. You become trained in death knight class DC.</p><p>At your Game Master's discretion, you may have to take a 1st-level death knight class feat with the oath trait. You can't retrain this feat. You gain both the @UUID[Compendium.death-knight.dk-class-features.Item.NScRFYhBY0H5tV9A]{Death's Call} and @UUID[Compendium.death-knight.dk-class-features.Item.dbAG3KWnjyHde4eb]{Runic Magic} class features, but you can hold a maximum of only 4 Runes, rather than 6. Your Runic Strike deals only 2 additional damage. You also choose one of the available sects, but you don't gain any of its features.</p><p><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the death knight archetype.</p>"
+    },
+    "level": {
+      "value": 2
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Strength +2 or Dexterity +2"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "attribute",
+        "adjustName": false,
+        "prompt": "PF2E.SpecificRule.Prompt.ClassDCAbilityScore",
+        "choices": [
+          {
+            "label": "PF2E.AbilityStr",
+            "value": "str"
+          },
+          {
+            "label": "PF2E.AbilityDex",
+            "value": "dex"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "path": "system.proficiencies.classDCs.death-knight.attribute",
+        "value": "{item|flags.system.rulesSelections.attribute}"
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "skill",
+        "adjustName": false,
+        "prompt": "Select a skill to become trained in.",
+        "choices": [
+          {
+            "label": "PF2E.Skill.Religion",
+            "value": "religion"
+          },
+          {
+            "label": "PF2E.Skill.Occultism",
+            "value": "occultism"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.{item|flags.system.rulesSelections.skill}.rank",
+        "value": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "sect",
+        "rollOption": "death-knight-sect",
+        "prompt": "Select a sect.",
+        "choices": [
+          {
+            "label": "Blood",
+            "value": "blood"
+          },
+          {
+            "label": "Frost",
+            "value": "frost"
+          },
+          {
+            "label": "Unholy",
+            "value": "unholy"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-class-features.Item.NScRFYhBY0H5tV9A",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-class-features.Item.dbAG3KWnjyHde4eb",
+        "allowDuplicate": false
+      }
+    ],
+    "traits": {
+      "rarity": "uncommon",
+      "value": [
+        "archetype",
+        "dedication",
+        "multiclass"
+      ]
+    },
+    "slug": "death-knight-dedication",
+    "subfeatures": {
+      "proficiencies": {
+        "death-knight": {
+          "attribute": null,
+          "rank": 1
+        }
+      }
+    }
+  }
+}

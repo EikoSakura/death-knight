@@ -1,0 +1,47 @@
+{
+  "_id": "9CtCKmBD3B19kvL9",
+  "_key": "!items!9CtCKmBD3B19kvL9",
+  "name": "Decaying Rose",
+  "type": "feat",
+  "img": "icons/magic/unholy/energy-smoke-pink.webp",
+  "folder": "XkDhVzKDCuUnpKNh",
+  "sort": 1600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your @UUID[Compendium.death-knight.dk-feats.Item.I4QDCM5CQU9F8FJi]{Death and Decay} causes enemies in its area to take @Damage[1d8[persistent,void]] damage each time they start or end their turn in the area. This damage can't heal undead enemies.</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Death and Decay"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "decaying-rose"
+  }
+}

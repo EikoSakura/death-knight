@@ -1,0 +1,89 @@
+{
+  "_id": "Bn3yvxsjwkhPgeHf",
+  "_key": "!items!Bn3yvxsjwkhPgeHf",
+  "name": "Unholy Sect",
+  "type": "feat",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "YZwdknA5UpBoePNg",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Where there is death, there is decay. Rot. Putrid flesh and festering miasma. Your runes are carved onto your flesh and the flesh of your foes, rotting them from the inside out and turning all you touch into putrid masses of blood and gore.</p><h3>Specialization</h3><p>Your Runic Strike action now deals its additional damage a second time as persistent poison, spirit, or void damage, chosen before making the attack roll, and exposes the target to @UUID[Compendium.death-knight.dk-effects.Item.6T2FZh4Ad7kSemBm]{Virulent Plague} (@Check[fortitude|against:death-knight], using your class DC as the saving throw DC and your level as the disease's level).</p><p>Multiple exposures to Virulent Plague you inflict incur a new saving throw as if it were a poison rather than a disease.</p><h3>Runic Power</h3><p>You gain the @UUID[Compendium.death-knight.dk-actions.Item.J2hMWA2cB09TzcpB]{Festering Strike} action.</p><h3>Mastery (9th)</h3><p>Your mastery over the dead allows your deadly plague to sink its claws deeper into your foes. Virulent Plague you inflict gains the virulent trait. Additionally, you can inflict Virulent Plague on creatures immune to diseases, but it doesn't gain the virulent trait against such a creature.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "unholy-rune",
+        "label": "Unholy Runic Strike: Persistent Damage",
+        "toggleable": true,
+        "alwaysActive": true,
+        "suboptions": [
+          {
+            "label": "PF2E.TraitPoison",
+            "value": "poison"
+          },
+          {
+            "label": "PF2E.TraitSpirit",
+            "value": "spirit"
+          },
+          {
+            "label": "PF2E.TraitVoid",
+            "value": "void"
+          }
+        ]
+      },
+      {
+        "key": "Note",
+        "selector": "strike-damage",
+        "title": "{item|name}",
+        "text": "The target is exposed to @UUID[Compendium.death-knight.dk-effects.Item.6T2FZh4Ad7kSemBm]{Virulent Plague} (@Check[fortitude|against:death-knight], using your class DC as the saving throw DC and your level as the disease's level).",
+        "predicate": [
+          "self:effect:runic-strike",
+          {
+            "or": [
+              "item:melee",
+              "item:thrown"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.J2hMWA2cB09TzcpB",
+        "allowDuplicate": false
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ],
+      "otherTags": [
+        "death-knight-sect"
+      ]
+    },
+    "slug": "unholy-sect"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "hbZqBGVIJX7mSQH8",
+  "_key": "!items!hbZqBGVIJX7mSQH8",
+  "name": "Blood Sect",
+  "type": "feat",
+  "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
+  "folder": "YZwdknA5UpBoePNg",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Your runes are carved and painted using blood. It matters not to you whether it is your blood or the blood of your enemies. The crimson flow invigorates and empowers you as you carve and split flesh from bone to let the warm life of your foes bring warmth to your cold, dead body.</p><h3>Specialization</h3><p>Each time you successfully use Runic Strike, you gain @UUID[Compendium.death-knight.dk-effects.Item.RsekA7pPYvCNNIBQ]{temporary Hit Points} equal to half your level (rounded up) for 2 rounds. If your Strike dealt no damage to the target, or if the target is immune to both bleed damage and spirit damage, you don't gain these temporary Hit Points.</p><h3>Runic Power</h3><p>You gain the @UUID[Compendium.death-knight.dk-actions.Item.vjYTMR05Sh6eBEPG]{Heart Strike} action.</p><h3>Mastery (9th)</h3><p>Your dead body can bring itself back to partial life through the use of blood. Once per day, when you reach 0 Hit Points, you can choose not to fall unconscious until the end of your next turn. If you regain any Hit Points before the end of your next turn, you don't fall unconscious, but your @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Wounded} condition still increases as if you had.</p><p>Additionally, your mastery over blood allows you to feast on and draw nourishment from fresh corpses. You gain the @UUID[Compendium.death-knight.dk-actions.Item.hOlDFNkBG85dkhOO]{Feast} exploration activity.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "Note",
+        "selector": "strike-damage",
+        "title": "{item|name}",
+        "text": "If this Strike dealt damage, you gain @UUID[Compendium.death-knight.dk-effects.Item.RsekA7pPYvCNNIBQ]{temporary Hit Points} equal to half your level for 2 rounds (unless the target is immune to both bleed and spirit damage).",
+        "predicate": [
+          "self:effect:runic-strike",
+          {
+            "or": [
+              "item:melee",
+              "item:thrown"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.vjYTMR05Sh6eBEPG",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.hOlDFNkBG85dkhOO",
+        "predicate": [
+          {
+            "gte": [
+              "self:level",
+              9
+            ]
+          }
+        ],
+        "reevaluateOnUpdate": true
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ],
+      "otherTags": [
+        "death-knight-sect"
+      ]
+    },
+    "slug": "blood-sect"
+  }
+}

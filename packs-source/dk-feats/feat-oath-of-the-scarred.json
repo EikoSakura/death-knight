@@ -1,0 +1,55 @@
+{
+  "_id": "iCYo4FrXm9jMwhUG",
+  "_key": "!items!iCYo4FrXm9jMwhUG",
+  "name": "Oath of the Scarred",
+  "type": "feat",
+  "img": "icons/magic/death/skeleton-skull-soul-blue.webp",
+  "folder": "KMYihuVwoyEAGQh8",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You had a near-death experience so intense, so powerful, that although your body perished, your soul remained. You gain death sense as a precise sense with a range of 30 feet, which allows you to see creatures with the ethereal, spirit, or undead traits, even while they are invisible. You also gain the @UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]{Diehard} feat as a bonus feat.</p><p>As part of this oath, you are compelled to bring rest to spirits and undead. As such, you can't willingly create undead or tamper with the souls of living beings. Failing to abide by this for too long without @UUID[Compendium.pf2e.spells-srd.Item.7Fd4lxozd11MQ55N]{Atoning} can cause your fractured soul to waver and leave your body, resulting in your true death.</p><p><em>Death sense is represented on your sheet as lifesense, restricted to ethereal, spirit, and undead creatures.</em></p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "Sense",
+        "selector": "lifesense",
+        "acuity": "precise",
+        "range": 30
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "oath"
+      ]
+    },
+    "slug": "oath-of-the-scarred"
+  }
+}

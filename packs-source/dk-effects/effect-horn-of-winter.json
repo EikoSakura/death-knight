@@ -1,0 +1,83 @@
+{
+  "_id": "fVo5KCDD3teQqeK7",
+  "_key": "!items!fVo5KCDD3teQqeK7",
+  "name": "Effect: Horn of Winter",
+  "type": "effect",
+  "img": "icons/magic/water/snowflake-ice-blue.webp",
+  "folder": null,
+  "sort": 1400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.XnVDZmlLMuRXu2sC]{Horn of Winter}</p><p>One attribute modifier of your choice increases by 1 for 3 rounds. This doesn't affect class features based on that attribute, but does affect damage rolls, attack rolls, skill checks, saving throws, and spell or class DCs.</p>"
+    },
+    "duration": {
+      "value": 3,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "attribute",
+        "prompt": "Select an attribute modifier to increase.",
+        "choices": [
+          {
+            "label": "PF2E.AbilityStr",
+            "value": "str"
+          },
+          {
+            "label": "PF2E.AbilityDex",
+            "value": "dex"
+          },
+          {
+            "label": "PF2E.AbilityCon",
+            "value": "con"
+          },
+          {
+            "label": "PF2E.AbilityInt",
+            "value": "int"
+          },
+          {
+            "label": "PF2E.AbilityWis",
+            "value": "wis"
+          },
+          {
+            "label": "PF2E.AbilityCha",
+            "value": "cha"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.abilities.{item|flags.system.rulesSelections.attribute}.mod",
+        "value": 1
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-horn-of-winter"
+  }
+}

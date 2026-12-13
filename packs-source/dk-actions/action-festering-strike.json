@@ -1,0 +1,40 @@
+{
+  "_id": "J2hMWA2cB09TzcpB",
+  "_key": "!items!J2hMWA2cB09TzcpB",
+  "name": "Festering Strike",
+  "type": "action",
+  "img": "icons/skills/melee/strike-blade-poison-green.webp",
+  "folder": null,
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "offensive",
+    "description": {
+      "value": "<p>You strike at an opponent's very soul, leaving them weakened. Make an unarmed, melee, or thrown weapon Strike. On a hit, the target is exposed to @UUID[Compendium.death-knight.dk-effects.Item.6T2FZh4Ad7kSemBm]{Virulent Plague} (@Check[fortitude|against:death-knight], using your class DC as the saving throw DC and your level as the disease's level). On a critical hit, the target treats the result of its saving throw as one degree of success worse.</p><p>If the creature was already afflicted by Virulent Plague, the disease instead increases by 1 stage without any saving throw.</p>"
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "disease",
+        "magical",
+        "runic-power"
+      ]
+    },
+    "slug": "festering-strike"
+  }
+}

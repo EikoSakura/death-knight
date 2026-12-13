@@ -1,0 +1,56 @@
+{
+  "_id": "JPSS9FAmlYoUvhSN",
+  "_key": "!items!JPSS9FAmlYoUvhSN",
+  "name": "Weapon Mastery",
+  "type": "feat",
+  "img": "systems/pf2e/icons/features/classes/weapon-mastery.webp",
+  "folder": null,
+  "sort": 1600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>You fully understand your weapons. Your proficiency ranks for simple and martial weapons and unarmed attacks increase to master.</p>"
+    },
+    "level": {
+      "value": 13
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "weapon-mastery-death-knight",
+    "subfeatures": {
+      "proficiencies": {
+        "simple": {
+          "rank": 3
+        },
+        "martial": {
+          "rank": 3
+        },
+        "unarmed": {
+          "rank": 3
+        }
+      }
+    }
+  }
+}

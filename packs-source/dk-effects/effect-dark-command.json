@@ -1,0 +1,88 @@
+{
+  "_id": "fHfU3NBtTvmOb5Ji",
+  "_key": "!items!fHfU3NBtTvmOb5Ji",
+  "name": "Effect: Dark Command",
+  "type": "effect",
+  "img": "icons/magic/control/control-influence-puppet.webp",
+  "folder": null,
+  "sort": 700000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.lZsUZ1gTfEPHZNBm]{Dark Command}</p><p>You are compelled to focus on the death knight. You take a penalty to attack rolls and all DCs if the action, Strike, or spell doesn't target or include the death knight. Use the toggle on your sheet when you do target them.</p><p>On a success, the effect lasts only 1 round. On a failure or critical failure, it ends once the death knight has taken damage originating from you (twice on a critical failure).</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "minutes",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "darkCommand",
+        "prompt": "Select the result of the saving throw.",
+        "choices": [
+          {
+            "label": "Success (–1, 1 round)",
+            "value": 1
+          },
+          {
+            "label": "Failure (–2)",
+            "value": 2
+          },
+          {
+            "label": "Critical Failure (–4)",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "dark-command-targeting",
+        "label": "Targeting the Death Knight (Dark Command)",
+        "toggleable": true
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "attack-roll",
+          "spell-dc",
+          "class-dc"
+        ],
+        "slug": "dark-command",
+        "label": "Dark Command",
+        "value": "-1 * @item.flags.system.rulesSelections.darkCommand",
+        "predicate": [
+          {
+            "not": "dark-command-targeting"
+          }
+        ]
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-dark-command"
+  }
+}

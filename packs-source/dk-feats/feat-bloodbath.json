@@ -1,0 +1,46 @@
+{
+  "_id": "Uato3vLoEy7gvaF6",
+  "_key": "!items!Uato3vLoEy7gvaF6",
+  "name": "Bloodbath",
+  "type": "feat",
+  "img": "icons/skills/melee/blood-slash-foam-red.webp",
+  "folder": "XZI3tLJHKrNkNKC3",
+  "sort": 5000000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 3
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once until recharged</p><hr /><p>You go into a frenzy, destroying all in your path. Make three Heart Strikes, Frost Strikes, or Festering Strikes. Don't increase your multiple attack penalty until all three Strikes have been made. If you hit the same creature more than once, combine the damage of those Strikes for the purposes of weaknesses and resistances. You can also @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Stride} up to your Speed during this action, before or after any of the individual Strikes. To recharge this action, you must @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Refocus} or spend at least 6 Runes.</p>"
+    },
+    "level": {
+      "value": 18
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "attack",
+        "death-knight",
+        "magical",
+        "runic-power"
+      ]
+    },
+    "slug": "bloodbath"
+  }
+}

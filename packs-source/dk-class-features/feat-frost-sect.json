@@ -1,0 +1,106 @@
+{
+  "_id": "1tA2JNaAIeZ51eZh",
+  "_key": "!items!1tA2JNaAIeZ51eZh",
+  "name": "Frost Sect",
+  "type": "feat",
+  "img": "icons/magic/water/snowflake-ice-blue.webp",
+  "folder": "YZwdknA5UpBoePNg",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Your body is already cold and numb, frigid to the touch of death. Through your runes, you can channel that frigid chill inside you and extend it to the world around you. By your hand, all will be made cold; all will be robbed of its vital warmth.</p><h3>Specialization</h3><p>Your Runic Strike action gains the Runic 2 trait. The additional damage from Runic Strike increases to 4 cold damage. When you gain the weapon specialization class feature, the cold damage increases to 8, and then to 10 when you gain the greater weapon specialization class feature.</p><h3>Runic Power</h3><p>You gain the @UUID[Compendium.death-knight.dk-actions.Item.quHKknbC3ngQOsAQ]{Frost Strike} action.</p><h3>Mastery (9th)</h3><p>Your mastery over frost freezes your perception of time, allowing you to have more time to perceive the world. You gain a +2 circumstance bonus to initiative rolls, and you can act even while surprised.</p><p>Additionally, your cold and calculated nature allows you to deliver a precise blow with ease. You gain the @UUID[Compendium.death-knight.dk-actions.Item.bWySC2a1yNirgDLP]{Killing Machine} action.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "flags.system.deathKnight.runicDamage",
+        "value": 4
+      },
+      {
+        "key": "ItemAlteration",
+        "itemType": "action",
+        "mode": "remove",
+        "property": "traits",
+        "value": "runic-1",
+        "predicate": [
+          "item:slug:runic-strike"
+        ]
+      },
+      {
+        "key": "ItemAlteration",
+        "itemType": "action",
+        "mode": "add",
+        "property": "traits",
+        "value": "runic-2",
+        "predicate": [
+          "item:slug:runic-strike"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.quHKknbC3ngQOsAQ",
+        "allowDuplicate": false
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "initiative",
+        "type": "circumstance",
+        "value": 2,
+        "label": "Frost Mastery",
+        "predicate": [
+          {
+            "gte": [
+              "self:level",
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.bWySC2a1yNirgDLP",
+        "predicate": [
+          {
+            "gte": [
+              "self:level",
+              9
+            ]
+          }
+        ],
+        "reevaluateOnUpdate": true
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ],
+      "otherTags": [
+        "death-knight-sect"
+      ]
+    },
+    "slug": "frost-sect"
+  }
+}

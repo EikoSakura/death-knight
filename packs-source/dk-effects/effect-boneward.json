@@ -1,0 +1,102 @@
+{
+  "_id": "zR7cX3tAcjswakJG",
+  "_key": "!items!zR7cX3tAcjswakJG",
+  "name": "Effect: Boneward",
+  "type": "effect",
+  "img": "icons/magic/defensive/armor-stone-skin.webp",
+  "folder": null,
+  "sort": 1100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.6DyCEW0hpOBMIvTs]{Boneward}</p><p>You gain resistance to bludgeoning and piercing damage equal to half your level (rounded up) until the start of your next turn. If you are of the Blood Sect, add your Strength modifier (minimum 1). With @UUID[Compendium.death-knight.dk-feats.Item.XWJTjxL1lfsiLPrt]{Unholy Vigor}, you also gain the same resistance to slashing damage.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "Resistance",
+        "type": "bludgeoning",
+        "value": "ceil(@actor.level/2)",
+        "predicate": [
+          {
+            "not": "feature:blood-sect"
+          }
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "bludgeoning",
+        "value": "max(1, @actor.abilities.str.mod + ceil(@actor.level/2))",
+        "predicate": [
+          "feature:blood-sect"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "piercing",
+        "value": "ceil(@actor.level/2)",
+        "predicate": [
+          {
+            "not": "feature:blood-sect"
+          }
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "piercing",
+        "value": "max(1, @actor.abilities.str.mod + ceil(@actor.level/2))",
+        "predicate": [
+          "feature:blood-sect"
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "slashing",
+        "value": "ceil(@actor.level/2)",
+        "predicate": [
+          "feat:unholy-vigor",
+          {
+            "not": "feature:blood-sect"
+          }
+        ]
+      },
+      {
+        "key": "Resistance",
+        "type": "slashing",
+        "value": "max(1, @actor.abilities.str.mod + ceil(@actor.level/2))",
+        "predicate": [
+          "feat:unholy-vigor",
+          "feature:blood-sect"
+        ]
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-boneward"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "NScRFYhBY0H5tV9A",
+  "_key": "!items!NScRFYhBY0H5tV9A",
+  "name": "Death's Call",
+  "type": "feat",
+  "img": "icons/magic/death/skull-humanoid-white-blue.webp",
+  "folder": null,
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Your body and soul have been defiled by the touch of death. Although your soul is yours, your body has grown cold and somewhat limp. You gain the undead trait and the @UUID[Compendium.pf2e.ancestryfeatures.Item.SAbzItAI4uwbdnQk]{Basic Undead Benefits}. Any intelligent creature who observes you can intuitively tell you are not quite alive, but also not quite dead.</p><p>At 5th level, you gain the @UUID[Compendium.pf2e.ancestryfeatures.Item.YGk41WV42aTM7CQV]{Advanced Undead Benefits}.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ActorTraits",
+        "add": [
+          "undead"
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.SAbzItAI4uwbdnQk",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.YGk41WV42aTM7CQV",
+        "predicate": [
+          {
+            "gte": [
+              "self:level",
+              5
+            ]
+          }
+        ],
+        "reevaluateOnUpdate": true
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "deaths-call"
+  }
+}

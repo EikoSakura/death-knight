@@ -1,0 +1,58 @@
+{
+  "_id": "sXGsOyM0tGRDuC8B",
+  "_key": "!items!sXGsOyM0tGRDuC8B",
+  "name": "Effect: Bone Shield",
+  "type": "effect",
+  "img": "icons/skills/wounds/anatomy-bone-joint.webp",
+  "folder": null,
+  "sort": 1200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.DHUEK1YDsjDPhLEQ]{Bone Shield}</p><p>You gain a +2 status bonus to saving throws and a +1 status bonus to AC for the same duration as the debilitation you inflicted. Adjust this effect's duration to match.</p>"
+    },
+    "duration": {
+      "value": 2,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "status",
+        "value": 2
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "ac",
+        "type": "status",
+        "value": 1
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-bone-shield"
+  }
+}

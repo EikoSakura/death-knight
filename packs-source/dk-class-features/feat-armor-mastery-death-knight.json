@@ -1,0 +1,59 @@
+{
+  "_id": "7a2JjucN4SVKr56h",
+  "_key": "!items!7a2JjucN4SVKr56h",
+  "name": "Armor Mastery",
+  "type": "feat",
+  "img": "icons/equipment/chest/breastplate-sculpted-grey.webp",
+  "folder": null,
+  "sort": 1900000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Your skill with armor improves, increasing your ability to prevent blows. Your proficiency ranks for light, medium, and heavy armor, as well as for unarmored defense, increase to master.</p>"
+    },
+    "level": {
+      "value": 17
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "armor-mastery-death-knight",
+    "subfeatures": {
+      "proficiencies": {
+        "light": {
+          "rank": 3
+        },
+        "medium": {
+          "rank": 3
+        },
+        "heavy": {
+          "rank": 3
+        },
+        "unarmored": {
+          "rank": 3
+        }
+      }
+    }
+  }
+}

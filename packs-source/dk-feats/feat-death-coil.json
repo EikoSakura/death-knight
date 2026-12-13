@@ -1,0 +1,48 @@
+{
+  "_id": "YpFTs8TFIWKd66HC",
+  "_key": "!items!YpFTs8TFIWKd66HC",
+  "name": "Death Coil",
+  "type": "feat",
+  "img": "icons/magic/death/projectile-skull-fire-purple.webp",
+  "folder": "IX2YmP6ZOFlSlwv8",
+  "sort": 1000000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 2
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Range</strong> melee or 60 feet; <strong>Targets</strong> 1 creature</p><p><strong>Defense</strong> AC</p><hr /><p>You launch a powerful blast of deadly spiritual energy at the target. Make a @Check[death-knight|defense:ac|traits:attack]{Runic Attack} against the target. On a hit, you deal @Damage[(floor((@actor.level+2)/3))d8[spirit]] damage to the target (double damage on a critical hit).</p><p>If you deal damage, the target becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} as its spirit is shaken, even if it's otherwise immune to fear effects.</p><p>The damage is 2d8 at 4th level and increases by 1d8 at 7th level and every 3 levels thereafter.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "attack",
+        "death-knight",
+        "magical",
+        "manipulate",
+        "runic-power",
+        "spirit"
+      ]
+    },
+    "slug": "death-coil"
+  }
+}

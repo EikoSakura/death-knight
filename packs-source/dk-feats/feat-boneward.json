@@ -1,0 +1,47 @@
+{
+  "_id": "6DyCEW0hpOBMIvTs",
+  "_key": "!items!6DyCEW0hpOBMIvTs",
+  "name": "Boneward",
+  "type": "feat",
+  "img": "icons/magic/defensive/armor-stone-skin.webp",
+  "folder": "XgRoumc4CmetdoFA",
+  "sort": 2800000,
+  "effects": [],
+  "flags": {
+    "death-knight": {
+      "onRuneSpend": "Compendium.death-knight.dk-effects.Item.zR7cX3tAcjswakJG"
+    }
+  },
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Through the use of runes, you have augmented your very bones to withstand more damage. After spending at least 1 Rune, you gain @UUID[Compendium.death-knight.dk-effects.Item.zR7cX3tAcjswakJG]{resistance to bludgeoning and piercing damage} equal to half your level (rounded up) until the start of your next turn.</p><p><strong>Special</strong> If you are of the Blood Sect, this resistance is instead equal to your Strength modifier plus half your level (rounded up, minimum 1).</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "boneward"
+  }
+}

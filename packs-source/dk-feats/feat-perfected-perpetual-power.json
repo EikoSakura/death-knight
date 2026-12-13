@@ -1,0 +1,47 @@
+{
+  "_id": "lDyRc0Iwgsld4zBd",
+  "_key": "!items!lDyRc0Iwgsld4zBd",
+  "name": "Perfected Perpetual Power",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-triangle-orange-purple.webp",
+  "folder": "Cgom9BiutpKKd9Xa",
+  "sort": 5300000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your runes are so immaculate that they leave no room for error. You automatically succeed at the flat check for @UUID[Compendium.death-knight.dk-feats.Item.XGPiJvEYJSuFwx2D]{Perpetual Power}.</p>"
+    },
+    "level": {
+      "value": 20
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Improved Perpetual Power"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "perfected-perpetual-power"
+  }
+}

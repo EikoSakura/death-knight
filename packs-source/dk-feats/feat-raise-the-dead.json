@@ -1,0 +1,46 @@
+{
+  "_id": "1FD3d0RKso4MtnwK",
+  "_key": "!items!1FD3d0RKso4MtnwK",
+  "name": "Raise the Dead",
+  "type": "feat",
+  "img": "icons/magic/death/undead-zombie-grave-green.webp",
+  "folder": "IX2YmP6ZOFlSlwv8",
+  "sort": 1200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 3
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You use the power of runes to animate the dead. You cast @UUID[Compendium.pf2e.spells-srd.Item.9WGeBwIIbbUuWKq0]{Summon Undead}, heightened to half your level (rounded up). You must spend 1 Rune each time you @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Sustain} this spell.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight",
+        "manipulate",
+        "runic-3"
+      ]
+    },
+    "slug": "raise-the-dead"
+  }
+}

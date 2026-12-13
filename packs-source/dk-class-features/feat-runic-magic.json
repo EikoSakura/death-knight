@@ -1,0 +1,121 @@
+{
+  "_id": "dbAG3KWnjyHde4eb",
+  "_key": "!items!dbAG3KWnjyHde4eb",
+  "name": "Runic Magic",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-carved-stone-purple.webp",
+  "folder": null,
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>As a death knight, you channel the power of unholy runes etched all through your body, armor, and weapon. Choose whether your runic magic is divine or occult in nature. Once made, this choice can't be changed. All death knight actions and feats that have the magical trait also gain the divine or occult trait based on your choice.</p><p>You gain the ability to generate and use Runes. You can hold up to 6 charged Runes at any given time. At the start of each of your turns, you regain 2 spent Runes, up to your maximum. If you aren't in a life-or-death situation (such as combat), you regain all spent Runes after 1 minute.</p><p>Runes are spent on certain death knight feats and abilities, as denoted by the Runic trait. Additionally, you gain the ability to generate Runic Power, which you can use on actions with the Runic Power trait.</p><h3>Runic Attack and Runic DC</h3><p>Certain actions call for a special attack called a @Check[death-knight|defense:ac|traits:attack]{Runic Attack}. Your runic attack modifier is equal to your class DC – 10. Any time an action with the Runic or Runic Power trait calls for a saving throw, that saving throw is made against your class DC.</p><h3>Runic Empowerment</h3><p>A death knight is able to use runes to empower their weapons and body with pure runic magic. You gain the @UUID[Compendium.death-knight.dk-actions.Item.nmE2D3MJkbZDTs6Z]{Runic Strike} action.</p><h3>Key Terms</h3><p><strong>Runic</strong> Many death knight actions require spending one or more Runes, denoted by the Runic trait and a number (such as Runic 2): the number of unspent Runes you must spend to use the action. Unless stated otherwise, Runes are spent regardless of the action's result.</p><p><strong>Runic Power</strong> Some actions require a more powerful energy. You gain @UUID[Compendium.death-knight.dk-effects.Item.1tBtWlkRhE8Yh3Kv]{Runic Power} by spending 3 or more Runes within 1 minute while you don't have runic power. You either have runic power or you don't, and it's lost if not spent within 1 minute. Actions with the Runic Power trait require you to have runic power, and spend it regardless of the action's result unless stated otherwise.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "runicTradition",
+        "rollOption": "runic-magic",
+        "prompt": "Select the tradition of your runic magic.",
+        "choices": [
+          {
+            "label": "PF2E.TraitDivine",
+            "value": "divine"
+          },
+          {
+            "label": "PF2E.TraitOccult",
+            "value": "occult"
+          }
+        ]
+      },
+      {
+        "key": "ItemAlteration",
+        "itemType": "feat",
+        "mode": "add",
+        "property": "traits",
+        "value": "{item|flags.system.rulesSelections.runicTradition}",
+        "predicate": [
+          "item:trait:death-knight",
+          "item:trait:magical"
+        ]
+      },
+      {
+        "key": "ItemAlteration",
+        "itemType": "action",
+        "mode": "add",
+        "property": "traits",
+        "value": "{item|flags.system.rulesSelections.runicTradition}",
+        "predicate": [
+          "item:trait:death-knight",
+          "item:trait:magical"
+        ]
+      },
+      {
+        "key": "SpecialResource",
+        "slug": "runes",
+        "label": "Runes",
+        "max": 6,
+        "predicate": [
+          "class:death-knight"
+        ]
+      },
+      {
+        "key": "SpecialResource",
+        "slug": "runes",
+        "label": "Runes",
+        "max": 4,
+        "predicate": [
+          {
+            "not": "class:death-knight"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "priority": 10,
+        "path": "flags.system.deathKnight.runicDamage",
+        "value": 2
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "priority": 10,
+        "path": "flags.system.deathKnight.runeRegen",
+        "value": 2
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.death-knight.dk-actions.Item.nmE2D3MJkbZDTs6Z",
+        "allowDuplicate": false
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "runic-magic"
+  }
+}

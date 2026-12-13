@@ -1,0 +1,48 @@
+{
+  "_id": "nmE2D3MJkbZDTs6Z",
+  "_key": "!items!nmE2D3MJkbZDTs6Z",
+  "name": "Runic Strike",
+  "type": "action",
+  "img": "icons/magic/symbols/runes-etched-steel-blade.webp",
+  "folder": null,
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "free"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "offensive",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per turn</p><hr /><p>You empower your weapon or body with runic magic. Your next unarmed, melee, or thrown weapon Strike deals 2 additional damage. When you gain the weapon specialization class feature, this additional damage increases to 4. If you have the greater weapon specialization class feature, it increases to 8. This additional damage is halved on weapons with the agile trait.</p><p>You can't use Runic Strike to empower an action or Strike with the Runic Power trait, nor can you use it to empower actions that would deal additional damage, such as @UUID[Compendium.pf2e.feats-srd.Item.2xk4jdwcCfmasYfT]{Vicious Swing} or a swashbuckler's finishers.</p>"
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight",
+        "magical",
+        "runic-1"
+      ]
+    },
+    "slug": "runic-strike",
+    "frequency": {
+      "max": 1,
+      "per": "turn"
+    },
+    "selfEffect": {
+      "name": "Effect: Runic Strike",
+      "uuid": "Compendium.death-knight.dk-effects.Item.w9SwcnL1KmH6cOjC"
+    }
+  }
+}

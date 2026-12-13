@@ -1,0 +1,46 @@
+{
+  "_id": "gUa0SFwmrKYamCnC",
+  "_key": "!items!gUa0SFwmrKYamCnC",
+  "name": "Visions of Life",
+  "type": "feat",
+  "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+  "folder": "KMYihuVwoyEAGQh8",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You are able to mask your undead appearance from others with enough work through a brief 10-minute ritual. You change your appearance as per the @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Illusory Disguise} spell, but you can use it only to take the appearance of a living, healthy version of your existing ancestry and gender. This disguise lasts until your next daily preparations, or until you @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo]{Dismiss} it, whichever comes first.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "exploration",
+        "magical",
+        "visual"
+      ]
+    },
+    "slug": "visions-of-life"
+  }
+}

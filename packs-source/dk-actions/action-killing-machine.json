@@ -1,0 +1,38 @@
+{
+  "_id": "bWySC2a1yNirgDLP",
+  "_key": "!items!bWySC2a1yNirgDLP",
+  "name": "Killing Machine",
+  "type": "action",
+  "img": "icons/magic/water/heart-ice-freeze.webp",
+  "folder": null,
+  "sort": 600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "free"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "offensive",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once until recharged</p><p><strong>Trigger</strong> You use @UUID[Compendium.death-knight.dk-actions.Item.quHKknbC3ngQOsAQ]{Frost Strike}.</p><hr /><p>Before rolling your Frost Strike, attempt a @Check[flat|dc:16]. To recharge Killing Machine, you must critically hit using Runic Strike, spend at least 4 Runes, or @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Refocus}.</p><hr /><p><strong>Success</strong> You improve the degree of success of the Frost Strike by one step. You can't use Killing Machine until it recharges.</p><p><strong>Failure</strong> Your Frost Strike is unchanged.</p><p><strong>Critical Failure</strong> You reduce the degree of success of the Frost Strike by one step. You can't use Killing Machine until it recharges.</p>"
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight"
+      ]
+    },
+    "slug": "killing-machine"
+  }
+}

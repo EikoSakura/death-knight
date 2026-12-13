@@ -1,0 +1,115 @@
+{
+  "id": "death-knight",
+  "title": "Death Knight",
+  "description": "The Death Knight class for Pathfinder Second Edition: an undead runic warrior with three sects (Blood, Frost, Unholy), a full class feat line from 1st to 20th level, a multiclass archetype, and automated Runes and Runic Power. Unofficial homebrew content adapted from https://scribe.pf2.tools/v/TWzhRyPv-death-knight.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "EikoSakura"
+    }
+  ],
+  "url": "https://github.com/EikoSakura/death-knight",
+  "manifest": "https://raw.githubusercontent.com/EikoSakura/death-knight/main/module.json",
+  "download": "https://github.com/EikoSakura/death-knight/archive/refs/heads/main.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "esmodules": ["scripts/death-knight.mjs"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "flags": {
+    "death-knight": {
+      "pf2e-homebrew": {
+        "classTraits": {
+          "death-knight": {
+            "label": "Death Knight",
+            "description": "This indicates abilities from the death knight class."
+          }
+        },
+        "featTraits": {
+          "runic-1": {
+            "label": "Runic 1",
+            "description": "You must spend 1 unspent Rune to use this action. Unless stated otherwise, Runes are spent regardless of the action's result."
+          },
+          "runic-2": {
+            "label": "Runic 2",
+            "description": "You must spend 2 unspent Runes to use this action. Unless stated otherwise, Runes are spent regardless of the action's result."
+          },
+          "runic-3": {
+            "label": "Runic 3",
+            "description": "You must spend 3 unspent Runes to use this action. Unless stated otherwise, Runes are spent regardless of the action's result."
+          },
+          "runic-power": {
+            "label": "Runic Power",
+            "description": "You must have runic power to use this action. You gain runic power by spending 3 or more Runes within 1 minute while you don't have runic power, and it is lost if not spent within 1 minute. Unless stated otherwise, your runic power is spent regardless of the action's result."
+          }
+        }
+      }
+    }
+  },
+  "packFolders": [
+    {
+      "name": "Death Knight",
+      "sorting": "m",
+      "color": "#3a1d5c",
+      "packs": ["dk-class", "dk-class-features", "dk-feats", "dk-actions", "dk-effects"]
+    }
+  ],
+  "packs": [
+    {
+      "name": "dk-class",
+      "label": "Death Knight Class",
+      "path": "packs/dk-class",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "dk-class-features",
+      "label": "Death Knight Class Features",
+      "path": "packs/dk-class-features",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "dk-feats",
+      "label": "Death Knight Feats",
+      "path": "packs/dk-feats",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "dk-actions",
+      "label": "Death Knight Actions",
+      "path": "packs/dk-actions",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "dk-effects",
+      "label": "Death Knight Effects",
+      "path": "packs/dk-effects",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "XGPiJvEYJSuFwx2D",
+  "_key": "!items!XGPiJvEYJSuFwx2D",
+  "name": "Perpetual Power",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-triangle-blue.webp",
+  "folder": "XkDhVzKDCuUnpKNh",
+  "sort": 1900000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your runes can be recharged through action, rather than inaction. Each time you spend runic power, attempt a @Check[flat|dc:15]. If you succeed, you instantly regain 2 spent Runes.</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "perpetual-power"
+  }
+}

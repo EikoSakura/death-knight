@@ -1,0 +1,52 @@
+{
+  "_id": "5GxcepVpu8qF2CLA",
+  "_key": "!items!5GxcepVpu8qF2CLA",
+  "name": "Effect: Howling Blast",
+  "type": "effect",
+  "img": "icons/magic/air/wind-tornado-wall-blue.webp",
+  "folder": null,
+  "sort": 1500000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.mFZ8Rd4DqRg708ef]{Howling Blast}</p><p>While you are taking persistent cold damage from Howling Blast, you take a –10-foot status penalty to all your Speeds. Remove this effect when the persistent damage ends.</p>"
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null,
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "all-speeds",
+        "type": "status",
+        "value": -10
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-howling-blast"
+  }
+}

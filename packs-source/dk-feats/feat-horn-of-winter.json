@@ -1,0 +1,50 @@
+{
+  "_id": "XnVDZmlLMuRXu2sC",
+  "_key": "!items!XnVDZmlLMuRXu2sC",
+  "name": "Horn of Winter",
+  "type": "feat",
+  "img": "icons/magic/water/snowflake-ice-snow-white.webp",
+  "folder": "dySc8DhrAL34BGrA",
+  "sort": 4200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 2
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per day</p><p><strong>Area</strong> @Template[type:emanation|distance:30]{30-foot emanation}</p><hr /><p>Raising your hand high, you let out a rallying cry which bolsters all who hear. You and all allies in the area each @UUID[Compendium.death-knight.dk-effects.Item.fVo5KCDD3teQqeK7]{increase one attribute modifier} of their choice by 1 for 3 rounds. This increase doesn't affect class features based on that attribute, but does affect things like damage rolls, attack rolls, skill checks, saving throws, and spell or class DCs.</p>"
+    },
+    "level": {
+      "value": 14
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "auditory",
+        "death-knight",
+        "magical",
+        "manipulate"
+      ]
+    },
+    "slug": "horn-of-winter",
+    "frequency": {
+      "max": 1,
+      "per": "day"
+    }
+  }
+}

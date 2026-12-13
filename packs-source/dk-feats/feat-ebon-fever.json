@@ -1,0 +1,43 @@
+{
+  "_id": "8d0VSj7AzFXFpC1p",
+  "_key": "!items!8d0VSj7AzFXFpC1p",
+  "name": "Ebon Fever",
+  "type": "feat",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "sDbPP0AkWqAFgemx",
+  "sort": 3400000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Afflictions you create last longer. Any persistent damage you inflict requires a @Check[flat|dc:17] to remove instead of DC 15.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "ebon-fever"
+  }
+}

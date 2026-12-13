@@ -1,0 +1,43 @@
+{
+  "_id": "DE8B44NGKdk77qDV",
+  "_key": "!items!DE8B44NGKdk77qDV",
+  "name": "Sect Mastery",
+  "type": "feat",
+  "img": "icons/magic/symbols/rune-sigil-horned-white-purple.webp",
+  "folder": null,
+  "sort": 1200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "classfeature",
+    "description": {
+      "value": "<p>Your dominion over your runes allows you to express mastery over them. You gain your sect's Mastery feature, as described in your sect: @UUID[Compendium.death-knight.dk-class-features.Item.hbZqBGVIJX7mSQH8]{Blood}, @UUID[Compendium.death-knight.dk-class-features.Item.1tA2JNaAIeZ51eZh]{Frost}, or @UUID[Compendium.death-knight.dk-class-features.Item.Bn3yvxsjwkhPgeHf]{Unholy}.</p>"
+    },
+    "level": {
+      "value": 9
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "sect-mastery"
+  }
+}

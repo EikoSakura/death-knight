@@ -1,0 +1,54 @@
+{
+  "_id": "z6XLJ2KIfa56vzww",
+  "_key": "!items!z6XLJ2KIfa56vzww",
+  "name": "Spirit Sense",
+  "type": "feat",
+  "img": "icons/magic/perception/third-eye-blue-red.webp",
+  "folder": "sDbPP0AkWqAFgemx",
+  "sort": 3900000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your ability to sense the dead becomes more acute, more sensitive. Your death sense now extends to 120 feet.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Oath of the Scarred"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "Sense",
+        "selector": "lifesense",
+        "acuity": "precise",
+        "range": 120
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "spirit-sense"
+  }
+}

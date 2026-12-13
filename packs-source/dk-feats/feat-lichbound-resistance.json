@@ -1,0 +1,53 @@
+{
+  "_id": "LOd0ObJAu53OQwLn",
+  "_key": "!items!LOd0ObJAu53OQwLn",
+  "name": "Lichbound Resistance",
+  "type": "feat",
+  "img": "icons/magic/death/skull-humanoid-crown-white-blue.webp",
+  "folder": "sDbPP0AkWqAFgemx",
+  "sort": 3700000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your benefactor has rewarded your loyalty with more power. Your resistance to spirit damage increases to be equal to your level.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Oath of the Lich"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "Resistance",
+        "type": "spirit",
+        "value": "@actor.level"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "lichbound-resistance"
+  }
+}

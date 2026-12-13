@@ -1,0 +1,52 @@
+{
+  "_id": "VRkuGESPEb1yChp1",
+  "_key": "!items!VRkuGESPEb1yChp1",
+  "name": "Effect: Chains of Ice",
+  "type": "effect",
+  "img": "icons/magic/control/debuff-chains-blue.webp",
+  "folder": null,
+  "sort": 600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.pxAEO3Y09xAA5qtJ]{Chains of Ice}</p><p>You take a –10-foot status penalty to your Speeds until the end of your next turn.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-end",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "all-speeds",
+        "type": "status",
+        "value": -10
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-chains-of-ice"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "_id": "rmIw01yD5zGOwGPt",
+  "_key": "!items!rmIw01yD5zGOwGPt",
+  "name": "Effect: Marrowrend",
+  "type": "effect",
+  "img": "icons/skills/wounds/bone-broken-marrow-red.webp",
+  "folder": null,
+  "sort": 900000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-feats.Item.HyOj2rXBa3NYPVG7]{Marrowrend}</p><p>You are @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} (@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 3} on a critical hit) for 2 rounds.</p>"
+    },
+    "duration": {
+      "value": 2,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "marrowrend",
+        "prompt": "Select the result of the Strike.",
+        "choices": [
+          {
+            "label": "Hit (Enfeebled 2)",
+            "value": 2
+          },
+          {
+            "label": "Critical Hit (Enfeebled 3)",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7",
+        "inMemoryOnly": true,
+        "allowDuplicate": false,
+        "onDeleteActions": {
+          "grantee": "restrict"
+        },
+        "alterations": [
+          {
+            "mode": "override",
+            "property": "badge-value",
+            "value": "{item|flags.system.rulesSelections.marrowrend}"
+          }
+        ]
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-marrowrend"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "TU3gsJtSmuXnQ9GR",
+  "_key": "!items!TU3gsJtSmuXnQ9GR",
+  "name": "Runic Flashback",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-star-magenta.webp",
+  "folder": "YdnheSU2tslhLE0y",
+  "sort": 4800000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "free"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Trigger</strong> You spend your runic power.</p><hr /><p>You hold onto lingering energy around your runes. You don't lose runic power until the end of your next turn. Repeated uses of this ability can destroy your body. Using this ability a second time before your next daily preparations causes you to become @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigued}. Using it a third time makes you @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} until your next daily preparations (or increases an existing drained condition by 1). Using it a fourth or subsequent time increases your drained condition by 1 for the same duration.</p>"
+    },
+    "level": {
+      "value": 16
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight"
+      ]
+    },
+    "slug": "runic-flashback",
+    "selfEffect": {
+      "name": "Effect: Runic Flashback",
+      "uuid": "Compendium.death-knight.dk-effects.Item.N1CYL55wDhO0BeOT"
+    }
+  }
+}

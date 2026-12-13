@@ -1,0 +1,43 @@
+{
+  "_id": "hOlDFNkBG85dkhOO",
+  "_key": "!items!hOlDFNkBG85dkhOO",
+  "name": "Feast",
+  "type": "action",
+  "img": "icons/magic/death/mouth-bite-fangs-vampire.webp",
+  "folder": null,
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "interaction",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per hour</p><hr /><p>You spend 10 minutes drinking the blood of a freshly killed creature. The creature must have died no more than 2 rounds ago (or be unconscious or helpless), and it must not be immune to bleed damage. You fully drain the target of all its remaining blood, regaining a number of Hit Points equal to 4 times its level.</p>"
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "exploration",
+        "manipulate"
+      ]
+    },
+    "slug": "feast",
+    "frequency": {
+      "max": 1,
+      "per": "PT1H"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "Mc5YBkp9opIb8xyV",
+  "_key": "!items!Mc5YBkp9opIb8xyV",
+  "name": "Dual Runic Strike",
+  "type": "feat",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "dJnUQNsDgUPuRmli",
+  "sort": 800000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You've learned how to weave your runic strikes with two weapons. You gain the @UUID[Compendium.pf2e.feats-srd.Item.onde0SxLoxLBTnvm]{Double Slice} feat as a bonus feat.</p><p><strong>Special</strong> A Double Slice improved using Runic Strike gains the Runic 1 trait, and you apply the additional damage from Runic Strike to both Strikes made using Double Slice. The additional damage is halved as if you were wielding an agile weapon for these Strikes, regardless of the actual traits of your weapons. Enable the Dual Runic Strike toggle while resolving such a Double Slice.</p>"
+    },
+    "level": {
+      "value": 2
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pf2e.feats-srd.Item.onde0SxLoxLBTnvm"
+      },
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "dual-runic-strike",
+        "label": "Dual Runic Strike (Double Slice)",
+        "toggleable": true
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "dual-runic-strike"
+  }
+}

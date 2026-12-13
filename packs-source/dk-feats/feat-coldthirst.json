@@ -1,0 +1,47 @@
+{
+  "_id": "tYLo5ahbYCN1oUJa",
+  "_key": "!items!tYLo5ahbYCN1oUJa",
+  "name": "Coldthirst",
+  "type": "feat",
+  "img": "icons/magic/water/ice-crystal-white.webp",
+  "folder": "YdnheSU2tslhLE0y",
+  "sort": 4600000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Successfully counteracting an action using Mind Freeze or Antimagic Zone grants you @UUID[Compendium.death-knight.dk-effects.Item.1tBtWlkRhE8Yh3Kv]{runic power}.</p>"
+    },
+    "level": {
+      "value": 16
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Mind Freeze or Antimagic Zone"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight"
+      ]
+    },
+    "slug": "coldthirst"
+  }
+}

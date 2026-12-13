@@ -1,0 +1,48 @@
+{
+  "_id": "ycQLbAOE2WOO3YY3",
+  "_key": "!items!ycQLbAOE2WOO3YY3",
+  "name": "Advanced Runemancy",
+  "type": "feat",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "folder": "8HTL2TtOlpAEMB98",
+  "sort": 5800000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You gain one death knight feat. For the purpose of meeting its prerequisites, your death knight level is equal to half your character level.</p><p><strong>Special</strong> You can select this feat more than once. Each time you select it, you gain another death knight feat.</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Basic Runemancy"
+        }
+      ]
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "slug": "advanced-runemancy",
+    "maxTakable": null
+  }
+}

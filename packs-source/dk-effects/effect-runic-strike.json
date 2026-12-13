@@ -1,0 +1,218 @@
+{
+  "_id": "w9SwcnL1KmH6cOjC",
+  "_key": "!items!w9SwcnL1KmH6cOjC",
+  "name": "Effect: Runic Strike",
+  "type": "effect",
+  "img": "icons/magic/symbols/runes-etched-steel-blade.webp",
+  "folder": null,
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.death-knight.dk-actions.Item.nmE2D3MJkbZDTs6Z]{Runic Strike}</p><p>Your next unarmed, melee, or thrown weapon Strike deals additional damage (halved for agile weapons). This effect is removed once that Strike is resolved.</p>"
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "fromSpell": false,
+    "level": {
+      "value": 1
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "strike-damage",
+        "slug": "runic-strike",
+        "label": "Runic Strike",
+        "value": "@actor.flags.system.deathKnight.runicDamage",
+        "predicate": [
+          {
+            "or": [
+              "item:melee",
+              "item:thrown"
+            ]
+          },
+          {
+            "not": "feature:frost-sect"
+          }
+        ]
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "strike-damage",
+        "slug": "runic-strike-frost",
+        "label": "Runic Strike (Frost)",
+        "value": "@actor.flags.system.deathKnight.runicDamage",
+        "predicate": [
+          {
+            "or": [
+              "item:melee",
+              "item:thrown"
+            ]
+          },
+          "feature:frost-sect"
+        ],
+        "damageType": "cold"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "strike-damage",
+        "slug": "runic-strike-plague-poison",
+        "label": "Runic Strike (Unholy)",
+        "value": "@actor.flags.system.deathKnight.runicDamage",
+        "predicate": [
+          {
+            "or": [
+              "item:melee",
+              "item:thrown"
+            ]
+          },
+          "feature:unholy-sect",
+          "unholy-rune:poison"
+        ],
+        "damageType": "poison",
+        "damageCategory": "persistent"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "strike-damage",
+        "slug": "runic-strike-plague-spirit",
+        "label": "Runic Strike (Unholy)",
+        "value": "@actor.flags.system.deathKnight.runicDamage",
+        "predicate": [
+          {
+            "or": [
+              "item:melee",
+              "item:thrown"
+            ]
+          },
+          "feature:unholy-sect",
+          "unholy-rune:spirit"
+        ],
+        "damageType": "spirit",
+        "damageCategory": "persistent"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "strike-damage",
+        "slug": "runic-strike-plague-void",
+        "label": "Runic Strike (Unholy)",
+        "value": "@actor.flags.system.deathKnight.runicDamage",
+        "predicate": [
+          {
+            "or": [
+              "item:melee",
+              "item:thrown"
+            ]
+          },
+          "feature:unholy-sect",
+          "unholy-rune:void"
+        ],
+        "damageType": "void",
+        "damageCategory": "persistent"
+      },
+      {
+        "key": "AdjustModifier",
+        "mode": "multiply",
+        "priority": 95,
+        "selector": "strike-damage",
+        "slug": "runic-strike",
+        "value": 0.5,
+        "predicate": [
+          {
+            "or": [
+              "item:trait:agile",
+              "dual-runic-strike"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "AdjustModifier",
+        "mode": "multiply",
+        "priority": 95,
+        "selector": "strike-damage",
+        "slug": "runic-strike-frost",
+        "value": 0.5,
+        "predicate": [
+          {
+            "or": [
+              "item:trait:agile",
+              "dual-runic-strike"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "AdjustModifier",
+        "mode": "multiply",
+        "priority": 95,
+        "selector": "strike-damage",
+        "slug": "runic-strike-plague-poison",
+        "value": 0.5,
+        "predicate": [
+          {
+            "or": [
+              "item:trait:agile",
+              "dual-runic-strike"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "AdjustModifier",
+        "mode": "multiply",
+        "priority": 95,
+        "selector": "strike-damage",
+        "slug": "runic-strike-plague-spirit",
+        "value": 0.5,
+        "predicate": [
+          {
+            "or": [
+              "item:trait:agile",
+              "dual-runic-strike"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "AdjustModifier",
+        "mode": "multiply",
+        "priority": 95,
+        "selector": "strike-damage",
+        "slug": "runic-strike-plague-void",
+        "value": 0.5,
+        "predicate": [
+          {
+            "or": [
+              "item:trait:agile",
+              "dual-runic-strike"
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-runic-strike"
+  }
+}

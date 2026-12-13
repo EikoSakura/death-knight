@@ -1,0 +1,46 @@
+{
+  "_id": "I4QDCM5CQU9F8FJi",
+  "_key": "!items!I4QDCM5CQU9F8FJi",
+  "name": "Death and Decay",
+  "type": "feat",
+  "img": "icons/magic/unholy/orb-smoking-green.webp",
+  "folder": "dJnUQNsDgUPuRmli",
+  "sort": 700000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Area</strong> @Template[type:burst|distance:10]{10-foot burst} centered on yourself</p><hr /><p>You conjure a magic circle that rots the very earth and slows down foes. All enemies treat this area as difficult terrain. The magic circle lasts for 2 rounds, but you can extend its duration by 1 round by @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Sustaining} it (up to 1 minute).</p>"
+    },
+    "level": {
+      "value": 2
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "concentrate",
+        "death-knight",
+        "magical",
+        "runic-2"
+      ]
+    },
+    "slug": "death-and-decay"
+  }
+}

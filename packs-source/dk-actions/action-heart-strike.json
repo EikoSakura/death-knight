@@ -1,0 +1,40 @@
+{
+  "_id": "vjYTMR05Sh6eBEPG",
+  "_key": "!items!vjYTMR05Sh6eBEPG",
+  "name": "Heart Strike",
+  "type": "action",
+  "img": "icons/skills/wounds/anatomy-organ-heart-red.webp",
+  "folder": null,
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "offensive",
+    "description": {
+      "value": "<p>You deliver a Strike which rends the target's heart with hemomancy, causing them to suffer while you sap their life force. Make a melee Strike against a creature within reach. On a success, you regain a number of Hit Points equal to half the damage dealt.</p><p>If your Strike dealt no damage to the target, or if the target is immune to both bleed damage and spirit damage, you don't regain any Hit Points.</p>"
+    },
+    "publication": {
+      "title": "Death Knight (Homebrew)",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "death-knight",
+        "flourish",
+        "magical",
+        "runic-power"
+      ]
+    },
+    "slug": "heart-strike"
+  }
+}
