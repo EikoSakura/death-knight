@@ -3,7 +3,7 @@
     "Settings": {
       "AutomateRunes": {
         "Name": "Automate Runes",
-        "Hint": "Regain Runes at the start of a death knight's turn, spend them when Runic actions are used, grant and spend Runic Power, and remove Runic Strike once the empowered Strike is resolved. Disable to track Runes by hand."
+        "Hint": "Regain Runes at the start of a death knight's turn, spend them when Runic actions are used, apply the effects of used actions such as Runic Strike, grant and spend Runic Power, and remove Runic Strike once the empowered Strike is resolved. Disable to track Runes by hand."
       }
     },
     "Notify": {

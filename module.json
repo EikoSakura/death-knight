@@ -2,7 +2,7 @@
   "id": "death-knight",
   "title": "Death Knight",
   "description": "The Death Knight class for Pathfinder Second Edition: an undead runic warrior with three sects (Blood, Frost, Unholy), a full class feat line from 1st to 20th level, a multiclass archetype, and automated Runes and Runic Power. Unofficial homebrew content adapted from https://scribe.pf2.tools/v/TWzhRyPv-death-knight.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "EikoSakura"

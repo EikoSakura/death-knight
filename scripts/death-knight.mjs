@@ -5,6 +5,7 @@
  * this script. This script only automates the Rune economy:
  *   - regain Runes at the start of each of your turns (and refill them when an encounter ends)
  *   - spend Runes when an action or feat with a "Runic N" trait is used (posted to chat)
+ *   - apply the self-applied effect of a used action or feat (such as Runic Strike), without the "Apply Effect" click
  *   - grant Runic Power after 3+ Runes are spent within 1 minute, and spend it on "Runic Power" actions
  *   - apply "when you spend a Rune" effects (Boneward, Icebound Fortitude)
  *   - remove the Runic Strike effect once the empowered Strike has been resolved
@@ -46,16 +47,55 @@ function findEffect(actor, slug) {
   return actor.itemTypes.effect.find((e) => e.slug === slug) ?? null;
 }
 
-async function applyEffect(actor, uuid, { refresh = false } = {}) {
-  const existing = actor.itemTypes.effect.find((e) => e.sourceId === uuid);
-  if (existing && !refresh) return existing;
+async function applyEffect(actor, uuid, { refresh = false, origin = null } = {}) {
+  const existing = actor.itemTypes.effect.filter((e) => e.sourceId === uuid);
+  if (existing.length && !refresh) return existing[0];
   const source = (await fromUuid(uuid))?.toObject();
-  if (!source) return null;
-  if (existing) await existing.delete();
+  if (source?.type !== "effect") return null;
+  if (existing.length) await actor.deleteEmbeddedDocuments("Item", existing.map((e) => e.id));
+  delete source._id;
   source._stats ??= {};
   source._stats.compendiumSource = uuid;
+  // The same origin data the system records when its "Apply Effect" button is clicked
+  if (origin?.item) {
+    const validTraits = CONFIG.PF2E?.effectTraits ?? {};
+    source.system.traits ??= {};
+    source.system.traits.value = (origin.item.system.traits?.value ?? []).filter((t) => t in validTraits);
+    source.system.context = {
+      origin: {
+        actor: actor.uuid,
+        token: origin.message?.token?.uuid ?? null,
+        item: origin.item.uuid,
+        spellcasting: null,
+        rollOptions: origin.item.getOriginData?.().rollOptions ?? [],
+      },
+      target: { actor: actor.uuid, token: actor.getActiveTokens(true, true).at(0)?.uuid ?? null },
+      roll: null,
+    };
+  }
   const [created] = await actor.createEmbeddedDocuments("Item", [source]);
   return created ?? null;
+}
+
+/**
+ * Apply the self-applied effect of a used action or feat, so the player doesn't have to click "Apply Effect" on its
+ * card. If the card has that button, it is replaced with the system's "applied" text so the effect isn't added twice.
+ */
+async function applySelfEffect(actor, item, message) {
+  const uuid = item.system.selfEffect?.uuid;
+  if (!uuid) return;
+  const effect = await applyEffect(actor, uuid, { refresh: true, origin: { item, message } });
+  if (!effect || !message?.content) return;
+  const card = document.createElement("div");
+  card.innerHTML = message.content;
+  const button = card.querySelector("button[data-action=applyEffect]");
+  if (!button) return;
+  const applied = document.createElement("span");
+  applied.classList.add("effect-applied");
+  const anchor = (await fromUuid(uuid))?.toAnchor({ attrs: { draggable: "true" } });
+  applied.innerHTML = game.i18n.format("PF2E.Item.Ability.SelfAppliedEffect.Applied", { effect: anchor?.outerHTML ?? effect.name });
+  button.replaceWith(applied);
+  await message.update({ content: card.innerHTML });
 }
 
 const hasRunicPower = (actor) => !!(findEffect(actor, SLUGS.runicPower) || findEffect(actor, SLUGS.runicFlashback));
@@ -86,12 +126,17 @@ async function spendRunes(actor, amount) {
   }
 }
 
+/** Spend runic power on a Runic Power action. Returns false if the actor had none to spend. */
 async function spendRunicPower(actor, item) {
   // Runic Flashback holds runic power until the end of the next turn
-  if (findEffect(actor, SLUGS.runicFlashback)) return;
+  if (findEffect(actor, SLUGS.runicFlashback)) return true;
   const power = findEffect(actor, SLUGS.runicPower);
-  if (power) await power.delete();
-  else ui.notifications.warn(game.i18n.format("DEATHKNIGHT.Notify.NoRunicPower", { actor: actor.name, item: item.name }));
+  if (!power) {
+    ui.notifications.warn(game.i18n.format("DEATHKNIGHT.Notify.NoRunicPower", { actor: actor.name, item: item.name }));
+    return false;
+  }
+  await power.delete();
+  return true;
 }
 
 function runeCost(item) {
@@ -103,20 +148,21 @@ function runeCost(item) {
 }
 
 /** An action or feat was used (its card was posted to chat). */
-async function onItemUsed(actor, item) {
+async function onItemUsed(actor, item, message) {
   const runes = getRunes(actor);
   if (!runes) return;
   const traits = item.system.traits?.value ?? [];
   const cost = runeCost(item);
-  if (cost > 0) {
-    if (runes.value < cost) {
-      ui.notifications.warn(
-        game.i18n.format("DEATHKNIGHT.Notify.NotEnoughRunes", { actor: actor.name, item: item.name, cost, value: runes.value }),
-      );
-    }
-    await spendRunes(actor, Math.min(cost, runes.value));
+  // Without the Runes to pay for it, nothing is spent or applied (the card's own button still works as an override)
+  if (runes.value < cost) {
+    ui.notifications.warn(
+      game.i18n.format("DEATHKNIGHT.Notify.NotEnoughRunes", { actor: actor.name, item: item.name, cost, value: runes.value }),
+    );
+    return;
   }
-  if (traits.includes("runic-power")) await spendRunicPower(actor, item);
+  if (cost > 0) await spendRunes(actor, cost);
+  if (traits.includes("runic-power") && !(await spendRunicPower(actor, item))) return;
+  await applySelfEffect(actor, item, message);
 }
 
 /** A Strike empowered by Runic Strike was resolved: the effect only lasts for that one Strike. */
@@ -152,7 +198,7 @@ Hooks.on("createChatMessage", async (message, _options, userId) => {
   if (Array.isArray(context?.options)) return onRoll(actor, context);
   if (message.isRoll) return;
   const item = message.item;
-  if (item?.isOfType?.("action", "feat")) await onItemUsed(actor, item);
+  if (item?.isOfType?.("action", "feat")) await onItemUsed(actor, item, message);
 });
 
 Hooks.on("pf2e.startTurn", async (combatant) => {

@@ -10,7 +10,7 @@ This is an unofficial Foundry implementation of the homebrew class published at 
 - **Three sects** — Blood, Frost, and Unholy, each with its Runic Strike specialization, Runic Power action, and 9th-level mastery.
 - **55 class feats** from 1st to 20th level, plus the **Death Knight multiclass archetype** (5 feats).
 - **Effects** for the class's abilities, including Virulent Plague with a stage counter.
-- **Rune automation** — Runes appear as a resource on the character sheet, are regained each turn, are spent when a Runic action is used, and build into Runic Power. A world setting turns the automation off.
+- **Rune automation** — Runes appear as a resource on the character sheet, are regained each turn, are spent when a Runic action is used (which also applies that action's effect, such as Runic Strike's extra damage), and build into Runic Power. A world setting turns the automation off.
 
 Legacy rules terms in the source document are converted to their Remaster equivalents (for example, Attack of Opportunity → Reactive Strike and Power Attack → Vicious Swing).
 
